@@ -1,0 +1,4816 @@
+{
+  "keywordDefinitions": {
+    "Aegis": "At max stacks, your next Attack becomes an Aegis Strike, a Critical Hit with Poise Damage increased by 25%. Max 4 stacks.",
+    "Aegis Strike": "Your next hit becomes a Critical Hit.",
+    "Afterimage": "Your next hit strikes again, dealing 25% of its damage and triggering on hit effects again.",
+    "Aim": "At max stacks, all stacks are spent and your next Aimed Action has Damage increased by 100%. Max 10 stacks.",
+    "Arc Charge": "Picking it up makes your next Attack hit a Critical Hit. Max 5 stacks.",
+    "Bastion": "Damage Resistance is increased by 20%. Lasts 8 seconds.",
+    "Black Ice": "Standing on it grants Focus Gain increased by 15% and adds 10% to the Frost buildup of enemies every second, per stack. Grows with stacks. Lasts 20 seconds. Max 3 stacks.",
+    "Blood Blob": "Picking it up heals 4% of your Max Health and grants 1 Serration.",
+    "Bloodlust": "At max stacks, your next Attack unleashes all stacks to deal Bleed damage and make enemies hit Bleed. The attack has Attack Speed increased by 25% and Damage increased by 25%, 50% against Bleeding enemies. Max 4 stacks.",
+    "Brand": "Damage Over Time is increased by 10% and Affliction Buildup is increased by 8% per stack. Lost when combat ends. Max 5 stacks.",
+    "Cadence": "Your next Skill has Stamina Cost reduced by 25% per stack. Skill hits spend all stacks. Max 4 stacks.",
+    "Carapace": "At max stacks, gain a Barrier of 10% of your Max Health and Uninterruptible. Being hit unleashes all stacks as a ring of spikes, dealing 150% Retaliation damage to enemies hit. Max 8 stacks.",
+    "Clarity": "Your next Spell has Focus Cost reduced by 25%.",
+    "Cloaked": "You are harder to see. Your first Attack hit becomes a Sneak Attack and breaks this effect. Starting a Rune Attack breaks it immediately.",
+    "Combo": "At max stacks, your next Attack hit unleashes Force Palm, dealing 125% damage in a cone in front of you. Being hit removes 3 stacks. Max 6 stacks.",
+    "Conviction": "Charged Attack damage and Perfect Charged Attack window are increased by 5% per stack. Dodging removes all stacks, except Perfect Dodges. Loses all stacks 10 seconds after combat ends. Max 5 stacks.",
+    "Counterstrike": "At max stacks, your next Attack made as an enemy's attack lands Parries it and deals 60% base Retaliation damage. Max 2 stacks.",
+    "Fervor": "Stamina Regeneration is increased by 30%. Lasts 10 seconds.",
+    "Fortress": "You and allies inside it gain a Barrier of 6% of Max Health every second, up to 30%.",
+    "Frostplate": "Ice damage is increased by 3% and Damage Resistance is increased by 5% per stack. Being hit removes all stacks. Max 6 stacks.",
+    "Heat": "Fire damage is increased by 4%, Focus Cost is increased by 2% per stack. At 5 stacks, your next Spell hit spends all stacks to unleash a Heat Burst, dealing 175% base Fire damage to enemies hit. Max 5 stacks.",
+    "Ice Shard": "Deals 150% base Ice damage to the first enemy that walks over it. Walking over it yourself consumes it to restore 8 Focus. Lasts 30 seconds. Max 5 at once.",
+    "Kinship": "At max stacks, Fletchy dives at your target 2 times, each dive dealing 75% damage. Counts as Damage Over Time. Max 8 stacks.",
+    "Litany": "Reaching Low Health spends all stacks to grant a Barrier of 6% of your Max Health per stack. Max 5 stacks.",
+    "Malady": "Healing Efficiency is increased by 3% and Damage Resistance is increased by 1% per stack. Each stack lasts 6 seconds. Max 10 stacks.",
+    "Maniac": "Attacks and Rune Attacks become Critical Hits. Lasts 10 seconds.",
+    "Mend": "Heals 5% of your Max Health every 2 seconds. Max 9 stacks.",
+    "Mirage": "At 4 or more stacks, your Dodge becomes a Blink that spends 4 stacks and deals 50% Physical damage along its path. Blinks can trigger Perfect Dodges. Max 8 stacks.",
+    "Nearby": "A radius of 6 units.",
+    "Needle Thread": "At max stacks, Charged Attack hits spend all stacks to deal 100% base damage to the target. Parries spend all stacks to deal 250% base Retaliation damage to the attacker instead. Builds on one enemy at a time. Max 5 stacks.",
+    "Pestilence": "Deals 5% Plague damage to enemies within 4 units every second, plus 2% for every 10 stacks. Counts as Damage Over Time. Lasts 4 seconds, refreshed by gaining a stack or hitting an enemy with an attack. Max 150 stacks.",
+    "Plague Rats": "Spells release them, one every 2 seconds. Each leaps at an enemy and explodes, dealing 250% base Plague damage. Counts as a Bomb. Max 5 stacks.",
+    "Pocket Bomb": "Attaches to its target. Bombs explode one at a time, dealing 75% base Bomb damage to enemies around it.",
+    "Primal Smash": "At max stacks, your next Attack hit unleashes an ancient copy of your weapon on the target, dealing 200% Physical damage and Heavy Poise Damage to enemies within 3 units. Max 8 stacks.",
+    "Quick": "Movement Speed is increased by 20%.",
+    "Rabid": "Damage is increased by 20%, but Damage Resistance is reduced by 10%. Lasts 10 seconds.",
+    "Radiant Fire": "Deals 50% Fire damage to enemies within 2.5 units every second. Counts as Damage Over Time. Max 10 stacks.",
+    "Rage": "Each stack makes Attack hits grant 2% of your Max Health as Regainable Health, 4% with a two-handed weapon. Lasts 6 seconds, refreshed by Attack hits. Max 3 stacks.",
+    "Razor": "Critical Chance is increased by 1% per stack. After 2 seconds without gaining a stack, loses 1 stack every 0.6 seconds. Max 20 stacks.",
+    "Regainable Health": "Recovered by damaging enemies. Holds up to 50% of your Max Health.",
+    "Retribution": "Your next Attack hit unleashes all stacks, each dealing 10% Retaliation damage to the target. Max 15 stacks.",
+    "Sanctuary": "Spells spend 5 or more stacks to create an area that heals you and allies inside it for 20% of your Max Focus as Health over 5 seconds, 50% at 10 stacks. Healing scales with Healing Efficiency. Max 10 stacks.",
+    "Savagery": "Physical and Bleed damage are increased by 7% per stack. At 3 stacks, Poise Defense is increased by 10. Lasts 6 seconds, refreshed by Attack hits. Max 3 stacks.",
+    "Savor": "At max stacks, consuming Food activates it: Critical Chance and Critical Damage are increased by 15% for every 5 stacks. Each stack lasts 3 seconds. Max 10 stacks.",
+    "Serration": "Damage is increased by 2.5% per stack. Rune Attack hits spend all stacks to rip out 1 Blood Blob for every 2 stacks. Picking up a Blood Blob heals 4% of your Max Health and grants 1 Serration. Max 8 stacks.",
+    "Shatter": "Physical hits against Frozen enemies end the Freeze and deal extra damage.",
+    "Sixth Sense": "Reveals enemy sight.",
+    "Slipstream": "Dodge Stamina Cost is reduced by 5% per stack. Lasts 6 seconds, refreshed by gaining a stack. Max 6 stacks.",
+    "Sneak": "A hit on an enemy that has not entered combat. Deals extra damage from Sneak Attack damage, 50% of it for Projectiles.",
+    "Soul": "Charged Attack hits spend 50 stacks to have Damage increased by 20% and heal 5% of your Max Health. Spell hits spend 100 stacks to have Damage increased by 20% and heal 15% of your Max Health. Max 100 stacks.",
+    "Spear's Reach": "Basic Attacks have Attack Range increased by 50%. Attacks count as Ranged Attacks. A Block, a Parry or being hit ends it.",
+    "Spirit Blade": "Attacks have Attack Range increased by 50% and count as Ranged Attacks. Focus Gain is increased by 7% per stack. Lasts 7 seconds. Max 3 stacks.",
+    "Stormlance": "Lasts 10 seconds. Your next Rune Attack or Aimed Action hit launches every Stormlance through the target. Max 2 at once.",
+    "Stormstrike": "Your next hit gains Lightning Infusion, Damage increased by 20% and Shock buildup increased by 75%. Max 3 stacks.",
+    "Struck Earth": "Deals 75% Lightning damage to enemies inside every second. Counts as Damage Over Time. Creating another extends the active one.",
+    "Surge": "Lightning damage is increased by 1% and Movement Speed is increased by 0.5% per stack. Being hit or Blocking an attack removes 7 stacks. Max 20 stacks.",
+    "Tempest Sphere": "Critical Chance is increased by 5% and Critical Damage is increased by 8% per Sphere. Spell hits launch every Sphere at the target, each dealing 100% Lightning damage. Max 3 at once.",
+    "Tempo": "Your next Charged Attack has Wind-up Duration reduced by 20%.",
+    "Unyielding": "At 6 stacks, your next Attack or Parry attempt unleashes all stacks, granting a Barrier of 25% of your Max Health for 8 seconds. Gains no stacks while the Barrier lasts. Max 6 stacks.",
+    "Vampirism": "Lifesteal is increased by 10%.",
+    "Vigil": "Each stack reduces incoming damage by 0.5% of your Max Health, up to 50% of the hit. Loses 1 stack every 6 seconds without hitting an enemy. Max 8 stacks.",
+    "Vulnerability": "The target has Damage Resistance reduced by 15%. Lasts 8 seconds.",
+    "Weak": "The target has Damage reduced by 15%. Lasts 10 seconds.",
+    "Winter's Bite": "Your next hit gains Ice Infusion, Damage increased by 20% and Frost buildup increased by 50%. Max 3 stacks.",
+    "Withdrawal": "Cannot gain Savor. Damage Resistance is reduced by 25%. Lasts 10 seconds.",
+    "Zealot's Flame": "Your next Attack gains Fire Infusion, Damage increased by 20% and Burn buildup increased by 75%. Max 3 stacks."
+  },
+  "traits": [
+    {
+      "id": "archer-kinship",
+      "className": "Archer",
+      "name": "Kinship",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Basic Attack hits grant 1 Kinship.\nCharged Attack hits grant 2 Kinship.",
+      "keywords": [
+        "Kinship"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (35).png"
+    },
+    {
+      "id": "archer-fleetfoot",
+      "className": "Archer",
+      "name": "Fleetfoot",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Ranged Attack hits grant Quick.",
+      "keywords": [
+        "Quick"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (36).png"
+    },
+    {
+      "id": "archer-ricochet",
+      "className": "Archer",
+      "name": "Ricochet",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 300,
+      "description": "Projectiles Ricochet once to a Nearby enemy.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (37).png"
+    },
+    {
+      "id": "archer-relentless-hunt",
+      "className": "Archer",
+      "name": "Relentless Hunt",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 400,
+      "description": "Every 5 Ranged Attack hits grant Fervor.",
+      "keywords": [
+        "Fervor"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (38).png"
+    },
+    {
+      "id": "archer-light-step",
+      "className": "Archer",
+      "name": "Light Step",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "After a Ranged Attack, your next Dodge becomes a Quickstep.",
+      "keywords": [],
+      "sourceImage": "Traits/Archer/Screenshot (39).png"
+    },
+    {
+      "id": "archer-feather-shot",
+      "className": "Archer",
+      "name": "Feather Shot",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Every 3 Ranged Attack hits throw a feather at the target, dealing 60% damage.\nPerfect Charged Attack hits count as 3.",
+      "keywords": [],
+      "sourceImage": "Traits/Archer/Screenshot (40).png"
+    },
+    {
+      "id": "archer-eagle-eye",
+      "className": "Archer",
+      "name": "Eagle Eye",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "While in combat with no enemy Nearby, Perfect Charged Attack window is\nincreased by 50%.\nPerfect Charged Attacks always have Damage increased by 10%.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (41).png"
+    },
+    {
+      "id": "archer-composure",
+      "className": "Archer",
+      "name": "Composure",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "While in combat, gain 1 Razor every second.\nBeing hit, Blocking an attack or leaving combat removes all Razor.",
+      "keywords": [
+        "Razor"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (42).png"
+    },
+    {
+      "id": "archer-perfect-precision",
+      "className": "Archer",
+      "name": "Perfect Precision",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 900,
+      "description": "Critical Chance is increased by 15% for each Perfect Charged Attack hit in\na row, up to 45%.\nAny other Attack hit resets it.",
+      "keywords": [],
+      "sourceImage": "Traits/Archer/Screenshot (43).png"
+    },
+    {
+      "id": "archer-spirit-bond",
+      "className": "Archer",
+      "name": "Spirit Bond",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 950,
+      "description": "Every 50 Focus spent grants 4 Kinship.",
+      "keywords": [
+        "Kinship"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (44).png"
+    },
+    {
+      "id": "archer-untouched",
+      "className": "Archer",
+      "name": "Untouched",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "While in combat, after 5 seconds without being hit or Blocking an attack,\nDamage Resistance is increased by 10%.\nAfter 10 seconds, gain Bastion instead.\nBeing hit or Blocking an attack removes the resistance and Bastion.",
+      "keywords": [
+        "Bastion"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (45).png"
+    },
+    {
+      "id": "archer-razor-rain",
+      "className": "Archer",
+      "name": "Razor Rain",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1100,
+      "description": "Ranged Attack hits grant 2 Razor.\nSpell hits spend all Razor to rain feathers on the target, dealing 50% damage\nfor every 4 stacks spent.",
+      "keywords": [
+        "Razor"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (46).png"
+    },
+    {
+      "id": "archer-keep-distance",
+      "className": "Archer",
+      "name": "Keep Distance",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "While no enemy is Nearby, Ranged Attack hits grant 2 Kinship and Aimed\nAction hits grant 8.",
+      "keywords": [
+        "Kinship",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (47).png"
+    },
+    {
+      "id": "archer-talon-strike",
+      "className": "Archer",
+      "name": "Talon Strike",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Fletchy strikes your target once instead of diving twice, dealing 75% damage\nand attaching 1 Pocket Bomb.\nIt explodes, dealing 225% base Bomb damage and Medium Poise Damage\nto enemies around it.",
+      "keywords": [],
+      "sourceImage": "Traits/Archer/Screenshot (48).png"
+    },
+    {
+      "id": "archer-apex-predator",
+      "className": "Archer",
+      "name": "Apex Predator",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Fletchy grants Tempo and Critical Chance increased by 15% for 8 seconds\ninstead of diving.\nPerfect Charged Attack hits extend the duration by 2 seconds.",
+      "keywords": [
+        "Tempo"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (49).png"
+    },
+    {
+      "id": "archer-guardian-wing",
+      "className": "Archer",
+      "name": "Guardian Wing",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Fletchy attacks 50% faster.\nOnce every 2 minutes, reaching Low Health restores 20% of your Max\nHealth and grants Bastion for 20 seconds.\nEach Kinship call reduces this cooldown by 10 seconds.",
+      "keywords": [
+        "Bastion"
+      ],
+      "sourceImage": "Traits/Archer/Screenshot (50).png"
+    },
+    {
+      "id": "assassin-stakeout",
+      "className": "Assassin",
+      "name": "Stakeout",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 100,
+      "description": "Staying still while Crouching or Sidling grants Sixth Sense.",
+      "keywords": [
+        "Sixth Sense"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (211).png"
+    },
+    {
+      "id": "assassin-sentence",
+      "className": "Assassin",
+      "name": "Sentence",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 250,
+      "description": "Sneak Attacks deal extra damage equal to 25% of your Backstab Damage,\n12% for Ranged Sneak Attacks.\nSneak Backstabs against enemies out of combat have Damage increased\nby 50%.",
+      "keywords": [
+        "Sneak"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (212).png"
+    },
+    {
+      "id": "assassin-vanish",
+      "className": "Assassin",
+      "name": "Vanish",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 350,
+      "description": "While in combat, after 2 seconds with no enemy Nearby, gain Cloaked.\nWhile out of combat, Sidling grants Cloaked.",
+      "keywords": [
+        "Cloaked",
+        "Sneak",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (213).png"
+    },
+    {
+      "id": "assassin-veiled-presence",
+      "className": "Assassin",
+      "name": "Veiled Presence",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 400,
+      "description": "While Crouching, Movement Speed is increased by 50% and you make no\nnoise.\nEnemies give up searching for you 100% faster.",
+      "keywords": [],
+      "sourceImage": "Traits/Assassin/Screenshot (214).png"
+    },
+    {
+      "id": "assassin-killing-intent",
+      "className": "Assassin",
+      "name": "Killing Intent",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "Rear Attacks deal extra damage equal to 5% of your Backstab Damage.\nBackstab Damage is increased by 15%.",
+      "keywords": [],
+      "sourceImage": "Traits/Assassin/Screenshot (215).png"
+    },
+    {
+      "id": "assassin-loophole",
+      "className": "Assassin",
+      "name": "Loophole",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Ranged Sneak Attacks apply Vulnerability.\nMelee Sneak Attacks consume Vulnerability to have Damage increased\nby 30%.",
+      "keywords": [
+        "Vulnerability",
+        "Sneak"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (216).png"
+    },
+    {
+      "id": "assassin-mistrial",
+      "className": "Assassin",
+      "name": "Mistrial",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Being noticed grants Quick.\nLosing Cloaked grants Quick for 2 seconds.",
+      "keywords": [
+        "Quick",
+        "Cloaked",
+        "Sneak"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (217).png"
+    },
+    {
+      "id": "assassin-echo",
+      "className": "Assassin",
+      "name": "Echo",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "While Sidling, knocking on a wall creates an illusory echo for 10 seconds.\nEnemies drawn to it ignore other noises and notice you 50% slower.",
+      "keywords": [],
+      "sourceImage": "Traits/Assassin/Screenshot (218).png"
+    },
+    {
+      "id": "assassin-apparition",
+      "className": "Assassin",
+      "name": "Apparition",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "For 3 seconds after being noticed, your next Attack becomes a Sneak Attack.\nWhile in combat, after 0.5 seconds with no enemy seeing you, gain Cloaked.",
+      "keywords": [
+        "Cloaked",
+        "Sneak"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (219).png"
+    },
+    {
+      "id": "assassin-restitution",
+      "className": "Assassin",
+      "name": "Restitution",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "Backstabs spend up to IOO Focus and have Damage increased by up to\n50%, based on Focus spent.\nKills restore 50% of it, 100% on enemies out of combat.",
+      "keywords": [],
+      "sourceImage": "Traits/Assassin/Screenshot (220).png"
+    },
+    {
+      "id": "assassin-death-warrant",
+      "className": "Assassin",
+      "name": "Death Warrant",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 900,
+      "description": "You can Backstab Elites and Giants out of combat without Staggering them.\nWhile in combat, you can Backstab them at 50% Stagger instead of full.",
+      "keywords": [],
+      "sourceImage": "Traits/Assassin/Screenshot (221).png"
+    },
+    {
+      "id": "assassin-intangible",
+      "className": "Assassin",
+      "name": "Intangible",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "Perfect Dodges grant Cloaked.",
+      "keywords": [
+        "Cloaked",
+        "Sneak"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (222).png"
+    },
+    {
+      "id": "assassin-ghost-story",
+      "className": "Assassin",
+      "name": "Ghost Story",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "While out of combat, gain Cloaked\nWhile Cloaked, gain Sixth Sense.",
+      "keywords": [
+        "Sixth Sense"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (223).png"
+    },
+    {
+      "id": "assassin-through-the-veil",
+      "className": "Assassin",
+      "name": "Through the Veil",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While Cloaked, Basic Attacks blink for a Focus Cost of 25, Charged\nAttacks for 50.\nThat Attack deals extra damage equal to 15% of your Backstab Damage.",
+      "keywords": [],
+      "sourceImage": "Traits/Assassin/Screenshot (224).png"
+    },
+    {
+      "id": "assassin-phantom-limb",
+      "className": "Assassin",
+      "name": "Phantom Limb",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Sneak Backstabs create a shadow that Backstabs another Nearby enemy.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Assassin/Screenshot (225).png"
+    },
+    {
+      "id": "assassin-bad-omen",
+      "className": "Assassin",
+      "name": "Bad Omen",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Starting a Rune Attack no longer breaks Cloaked, letting it trigger a Sneak\nAttack.\nWhile Cloaked, Rune Attacks have Focus Cost increased by 25%.",
+      "keywords": [],
+      "sourceImage": "Traits/Assassin/Screenshot (226).png"
+    },
+    {
+      "id": "barbarian-heavy-hands",
+      "className": "Barbarian",
+      "name": "Heavy Hands",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Attack hits grant 1 Primal Smash, 2 with a two-handed weapon.",
+      "keywords": [
+        "Primal Smash"
+      ],
+      "sourceImage": "Traits/Barbarian/Screenshot (51).png"
+    },
+    {
+      "id": "barbarian-brawn",
+      "className": "Barbarian",
+      "name": "Brawn",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 250,
+      "description": "Attack Stamina Cost is reduced by 15%.",
+      "keywords": [],
+      "sourceImage": "Traits/Barbarian/Screenshot (52).png"
+    },
+    {
+      "id": "barbarian-shrug-it-off",
+      "className": "Barbarian",
+      "name": "Shrug It Off",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 400,
+      "description": "Being hit grants 1 Savagery.",
+      "keywords": [
+        "Savagery"
+      ],
+      "sourceImage": "Traits/Barbarian/Screenshot (53).png"
+    },
+    {
+      "id": "barbarian-follow-through",
+      "className": "Barbarian",
+      "name": "Follow Through",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "After Staggering an enemy, your next Attack has Damage increased by\n50%.",
+      "keywords": [],
+      "sourceImage": "Traits/Barbarian/Screenshot (54).png"
+    },
+    {
+      "id": "barbarian-grudge",
+      "className": "Barbarian",
+      "name": "Grudge",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 600,
+      "description": "Every 1% of your Max Health lost restores 2% of your Max Stamina.",
+      "keywords": [],
+      "sourceImage": "Traits/Barbarian/Screenshot (55).png"
+    },
+    {
+      "id": "barbarian-meet-it-head-on",
+      "className": "Barbarian",
+      "name": "Meet It Head on",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Being hit while attacking grants 2 Savagery.",
+      "keywords": [
+        "Savagery"
+      ],
+      "sourceImage": "Traits/Barbarian/Screenshot (56).png"
+    },
+    {
+      "id": "barbarian-pain-is-fuel",
+      "className": "Barbarian",
+      "name": "Pain Is Fuel",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Damage is increased by 3% for every 10% of your Max Health missing.",
+      "keywords": [],
+      "sourceImage": "Traits/Barbarian/Screenshot (57).png"
+    },
+    {
+      "id": "barbarian-thick-hide",
+      "className": "Barbarian",
+      "name": "Thick Hide",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Max Health is increased by 5%.\nWhile at Max Savagery, Max Health is increased by an extra 15%.",
+      "keywords": [
+        "Savagery"
+      ],
+      "sourceImage": "Traits/Barbarian/Screenshot (58).png"
+    },
+    {
+      "id": "barbarian-savage-swing",
+      "className": "Barbarian",
+      "name": "Savage Swing",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "For 8 seconds after being hit, Attack hits grant 1 Savagery.",
+      "keywords": [
+        "Savagery"
+      ],
+      "sourceImage": "Traits/Barbarian/Screenshot (59).png"
+    },
+    {
+      "id": "barbarian-pile-on",
+      "className": "Barbarian",
+      "name": "Pile on",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Attack hits against Staggered enemies grant 3 Savagery.",
+      "keywords": [
+        "Savagery"
+      ],
+      "sourceImage": "Traits/Barbarian/Screenshot (60).png"
+    },
+    {
+      "id": "barbarian-bloodied",
+      "className": "Barbarian",
+      "name": "Bloodied",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "While your Health is below 70%, Attack hits grant 1 Savagery.",
+      "keywords": [
+        "Savagery"
+      ],
+      "sourceImage": "Traits/Barbarian/Screenshot (61).png"
+    },
+    {
+      "id": "barbarian-wrath-of-the-ancients",
+      "className": "Barbarian",
+      "name": "Wrath of the Ancients",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1200,
+      "description": "Staggering an enemy unleashes Primal Smash.",
+      "keywords": [
+        "Primal Smash"
+      ],
+      "sourceImage": "Traits/Barbarian/Screenshot (62).png"
+    },
+    {
+      "id": "barbarian-blood-feud",
+      "className": "Barbarian",
+      "name": "Blood Feud",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Max Savagery is increased by 3 and it lasts 10 seconds, but Damage\nResistance is reduced by 2% per stack.\nPerfect Dodges grant 1 Savagery.",
+      "keywords": [],
+      "sourceImage": "Traits/Barbarian/Screenshot (63).png"
+    },
+    {
+      "id": "barbarian-weight-of-the-ages",
+      "className": "Barbarian",
+      "name": "Weight of the Ages",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Primal Smash has Damage increased by 25% for every 30 Weight , up to\n350% damage.",
+      "keywords": [],
+      "sourceImage": "Traits/Barbarian/Screenshot (64).png"
+    },
+    {
+      "id": "barbarian-demon-within",
+      "className": "Barbarian",
+      "name": "Demon Within",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Reaching Max Savagery grants Physical and Bleed damage increased\nby 25% and Damage Resistance increased by 20% for 10 seconds.\nDodging ends it early. When it ends, lose all Savagery.",
+      "keywords": [],
+      "sourceImage": "Traits/Barbarian/Screenshot (65).png"
+    },
+    {
+      "id": "barbarian-earthshaker",
+      "className": "Barbarian",
+      "name": "Earthshaker",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "After unleashing Primal Smash, your next 3 Attack hits apply Vulnerability\nand have Damage increased by 25%.\nPrimal Smash cannot be gained until all hits are used.",
+      "keywords": [],
+      "sourceImage": "Traits/Barbarian/Screenshot (66).png"
+    },
+    {
+      "id": "berserker-wounded-beast",
+      "className": "Berserker",
+      "name": "Wounded Beast",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Regainable Health from the damage you take is increased by 30%.\nPoise Defense is increased by 10.",
+      "keywords": [
+        "Regainable Health"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (67).png"
+    },
+    {
+      "id": "berserker-breaking-point",
+      "className": "Berserker",
+      "name": "Breaking Point",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Every 20% of your Max Health lost grants 1 Rage.",
+      "keywords": [
+        "Rage"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (68).png"
+    },
+    {
+      "id": "berserker-double-edged-axe",
+      "className": "Berserker",
+      "name": "Double Edged Axe",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Physical damage is increased by 15%, but Physical damage taken is\nincreased by 10%.",
+      "keywords": [],
+      "sourceImage": "Traits/Berserker/Screenshot (69).png"
+    },
+    {
+      "id": "berserker-coup",
+      "className": "Berserker",
+      "name": "Coup",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 400,
+      "description": "For 3 seconds after being hit, your next hit grants 1 Rage.",
+      "keywords": [
+        "Rage"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (70).png"
+    },
+    {
+      "id": "berserker-grit",
+      "className": "Berserker",
+      "name": "Grit",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "Regainable Health from the damage you take is increased by 30%.",
+      "keywords": [
+        "Regainable Health"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (71).png"
+    },
+    {
+      "id": "berserker-open-wounds",
+      "className": "Berserker",
+      "name": "Open Wounds",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 600,
+      "description": "Every 10% of your Max Health lost restores 7 Focus .",
+      "keywords": [],
+      "sourceImage": "Traits/Berserker/Screenshot (72).png"
+    },
+    {
+      "id": "berserker-lean-in",
+      "className": "Berserker",
+      "name": "Lean in",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Being hit while attacking grants 2 Rage.",
+      "keywords": [
+        "Rage"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (73).png"
+    },
+    {
+      "id": "berserker-battle-hunger",
+      "className": "Berserker",
+      "name": "Battle Hunger",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 700,
+      "description": "Spells grant Vampirism for 5 seconds.",
+      "keywords": [
+        "Vampirism"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (74).png"
+    },
+    {
+      "id": "berserker-red-thirst",
+      "className": "Berserker",
+      "name": "Red Thirst",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "While at 15% or more Lifesteal, Regainable Health from the damage you\ntake is increased by 60%.",
+      "keywords": [
+        "Regainable Health"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (75).png"
+    },
+    {
+      "id": "berserker-see-red",
+      "className": "Berserker",
+      "name": "See Red",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Being hit grants 1 Rage.",
+      "keywords": [
+        "Rage"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (76).png"
+    },
+    {
+      "id": "berserker-berserker-s-bargain",
+      "className": "Berserker",
+      "name": "Berserker's Bargain",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 900,
+      "description": "If you would become Overexerted, restore 50% of your Max Stamina\ninstead, but lose 20% of your Max Health.\nThis can happen once every 10 seconds.",
+      "keywords": [],
+      "sourceImage": "Traits/Berserker/Screenshot (77).png"
+    },
+    {
+      "id": "berserker-struggler-s-resolve",
+      "className": "Berserker",
+      "name": "Struggler's Resolve",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "For 3 seconds after losing Health, your next Attack hit has Damage\nincreased by 1%-20%, based on Max Health lost, and grants 1 Rage.\nDamage Resistance is reduced by 5%.",
+      "keywords": [
+        "Rage"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (78).png"
+    },
+    {
+      "id": "berserker-blood-rite",
+      "className": "Berserker",
+      "name": "Blood Rite",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "Spells make you Bleed for 6 seconds.\nWhile Bleeding, Physical and Bleed damage are increased by 15%.\nBleed damage you take becomes Regainable Health.",
+      "keywords": [
+        "Regainable Health"
+      ],
+      "sourceImage": "Traits/Berserker/Screenshot (79).png"
+    },
+    {
+      "id": "berserker-blood-rage",
+      "className": "Berserker",
+      "name": "Blood Rage",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Damage is also increased by 6% and Stamina Cost is reduced by 5% per\nRage stack.\nRegainable Health recovers twice as fast.",
+      "keywords": [],
+      "sourceImage": "Traits/Berserker/Screenshot (80).png"
+    },
+    {
+      "id": "berserker-monster",
+      "className": "Berserker",
+      "name": "Monster",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Damage is increased by 3% and Damage Resistance is increased by 2%\nfor every 5% of your Max Health missing, up to 10 times.\nOnly Spell hits recover Regainable Health.",
+      "keywords": [],
+      "sourceImage": "Traits/Berserker/Screenshot (81).png"
+    },
+    {
+      "id": "berserker-blood-furnace",
+      "className": "Berserker",
+      "name": "Blood Furnace",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Spells turn each Rage stack into a Barrier of 5% of your Max Health for\n6 seconds. After 6 seconds, the Barrier explodes, dealing 80% Physical\ndamage per Rage stack to enemies hit.",
+      "keywords": [],
+      "sourceImage": "Traits/Berserker/Screenshot (82).png"
+    },
+    {
+      "id": "brute-bristleback",
+      "className": "Brute",
+      "name": "Bristleback",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Basic Attack hits grant 1 Carapace, 2 for a Charged Attack.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (147).png"
+    },
+    {
+      "id": "brute-thick-skin",
+      "className": "Brute",
+      "name": "Thick Skin",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Being hit deals 30% base Retaliation damage to the attacker.\nDamage Resistance is increased by 5%.",
+      "keywords": [],
+      "sourceImage": "Traits/Brute/Screenshot (148).png"
+    },
+    {
+      "id": "brute-weighted-quills",
+      "className": "Brute",
+      "name": "Weighted Quills",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "‘Retaliation damage is increased by 5% for every 30 Weight .",
+      "keywords": [],
+      "sourceImage": "Traits/Brute/Screenshot (149).png"
+    },
+    {
+      "id": "brute-turtle-up",
+      "className": "Brute",
+      "name": "Turtle Up",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 400,
+      "description": "Being hit grants 2 Carapace. Blocking an attack also grants 2 Carapace.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (150).png"
+    },
+    {
+      "id": "brute-old-scores",
+      "className": "Brute",
+      "name": "Old Scores",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "Attack hits against enemies that hit you in the last 6 seconds grant 4\nCarapace. Blocked and Parried attacks also count.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (151).png"
+    },
+    {
+      "id": "brute-slow-growth",
+      "className": "Brute",
+      "name": "Slow Growth",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 600,
+      "description": "While in combat, gain 1 Carapace every 3 seconds.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (152).png"
+    },
+    {
+      "id": "brute-hardened-shell",
+      "className": "Brute",
+      "name": "Hardened Shell",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Perfect Dodges grant 4 Carapace.\nBarrier gain is increased by 15%.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (153).png"
+    },
+    {
+      "id": "brute-quillward",
+      "className": "Brute",
+      "name": "Quillward",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Every 25 Focus spent grants 2 Carapace.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (154).png"
+    },
+    {
+      "id": "brute-spite",
+      "className": "Brute",
+      "name": "Spite",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Parries grant 8 Carapace and deal 60% base Retaliation damage to the\nattacker.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (155).png"
+    },
+    {
+      "id": "brute-hard-knocks",
+      "className": "Brute",
+      "name": "Hard Knocks",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "Interrupting an enemy grants 1 Carapace. Perfect Charged Attack hits grant 3\nCarapace.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (156).png"
+    },
+    {
+      "id": "brute-pincushion",
+      "className": "Brute",
+      "name": "Pincushion",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 900,
+      "description": "Being hit deals 60% base Retaliation damage to the attacker.",
+      "keywords": [],
+      "sourceImage": "Traits/Brute/Screenshot (157).png"
+    },
+    {
+      "id": "brute-vengeful-hide",
+      "className": "Brute",
+      "name": "Vengeful Hide",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "Blocking an attack with a Great Shield grants 3 Carapace and deals 20%\nbase Retaliation damage to the attacker.",
+      "keywords": [
+        "Carapace"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (158).png"
+    },
+    {
+      "id": "brute-brittle-shell",
+      "className": "Brute",
+      "name": "Brittle Shell",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "Unleashing Carapace deals 60% damage to enemies hit.\nLose 4 Max Carapace.",
+      "keywords": [],
+      "sourceImage": "Traits/Brute/Screenshot (159).png"
+    },
+    {
+      "id": "brute-thornwake",
+      "className": "Brute",
+      "name": "Thornwake",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Unleashing Carapace applies Weak to enemies hit and grants a Barrier of\n5% of your Max Health, up to 10%.",
+      "keywords": [
+        "Weak"
+      ],
+      "sourceImage": "Traits/Brute/Screenshot (160).png"
+    },
+    {
+      "id": "brute-skewer",
+      "className": "Brute",
+      "name": "Skewer",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Blocking an attack at Max Carapace unleashes it forward, dealing 200%\nRetaliation damage, 300% for a Parry.\nBeing hit no longer unleashes Carapace.",
+      "keywords": [],
+      "sourceImage": "Traits/Brute/Screenshot (161).png"
+    },
+    {
+      "id": "brute-stoneshell",
+      "className": "Brute",
+      "name": "Stoneshell",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Being hit deals 5% base Retaliation damage per Carapace stack to the\nattacker.\nWhile at max stacks, gain a Barrier of 2% of your Max Health every\nsecond, up to 10%.\nCarapace is no longer unleashed.",
+      "keywords": [],
+      "sourceImage": "Traits/Brute/Screenshot (162).png"
+    },
+    {
+      "id": "cleric-offering",
+      "className": "Cleric",
+      "name": "Offering",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Basic Attack hits grant 1 Sanctuary. Charged Attack hits grant 2 Sanctuary.",
+      "keywords": [
+        "Sanctuary"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232826.png"
+    },
+    {
+      "id": "cleric-toll",
+      "className": "Cleric",
+      "name": "Toll",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Healing Efficiency is increased by 15%.\nferonces",
+      "keywords": [],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232831.png"
+    },
+    {
+      "id": "cleric-measured-blows",
+      "className": "Cleric",
+      "name": "Measured Blows",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 350,
+      "description": "Spells grant 2 Mend to you and Nearby allies.",
+      "keywords": [
+        "Mend",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232842.png"
+    },
+    {
+      "id": "cleric-overflow",
+      "className": "Cleric",
+      "name": "Overflow",
+      "tier": 1,
+      "type": "Utility",
+      "cost": null,
+      "description": "Excess healing becomes a Barrier, up to 10% of your Max Health.",
+      "keywords": [],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232846.png"
+    },
+    {
+      "id": "cleric-war-chant",
+      "className": "Cleric",
+      "name": "War Chant",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "Charged Attack hits grant Fervor to you and Nearby allies.",
+      "keywords": [
+        "Fervor",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232848.png"
+    },
+    {
+      "id": "cleric-warding-verse",
+      "className": "Cleric",
+      "name": "Warding Verse",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 600,
+      "description": "Blocking an attack grants 1 Litany to you and Nearby allies, 2 for a Parry.",
+      "keywords": [
+        "Litany",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232850.png"
+    },
+    {
+      "id": "cleric-wellspring",
+      "className": "Cleric",
+      "name": "Wellspring",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Being healed restores Focus equal to 10% of the healing.",
+      "keywords": [],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232853.png"
+    },
+    {
+      "id": "cleric-tithe",
+      "className": "Cleric",
+      "name": "Tithe",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 700,
+      "description": "Every 25 Focus spent grants 1 Sanctuary.",
+      "keywords": [
+        "Sanctuary"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232855.png"
+    },
+    {
+      "id": "cleric-refrain",
+      "className": "Cleric",
+      "name": "Refrain",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Perfect Dodges grant 2 Litany to you and Nearby allies.",
+      "keywords": [
+        "Litany",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232858.png"
+    },
+    {
+      "id": "cleric-open-hand",
+      "className": "Cleric",
+      "name": "Open Hand",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Every 100 Focus spent grants Clarity to you and Nearby allies.",
+      "keywords": [
+        "Clarity",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232900.png"
+    },
+    {
+      "id": "cleric-devotion",
+      "className": "Cleric",
+      "name": "Devotion",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Every 25 Focus spent grants 1 Radiant Fire.",
+      "keywords": [
+        "Radiant Fire"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232902.png"
+    },
+    {
+      "id": "cleric-stand-fast",
+      "className": "Cleric",
+      "name": "Stand Fast",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "Perfect Dodges grant Bastion to you and Nearby allies.",
+      "keywords": [
+        "Bastion",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232904.png"
+    },
+    {
+      "id": "cleric-trial-by-fire",
+      "className": "Cleric",
+      "name": "Trial by Fire",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "Blocking an attack grants 1 Radiant Fire. Parries grant 3 Radiant Fire.",
+      "keywords": [
+        "Radiant Fire"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232907.png"
+    },
+    {
+      "id": "cleric-living-shrine",
+      "className": "Cleric",
+      "name": "Living Shrine",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Sanctuary follows you and heals 25% of your Max Focus as Health over\n5 seconds, 60% at 10 or more stacks.\nferonces\n19 Too!",
+      "keywords": [],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232909.png"
+    },
+    {
+      "id": "cleric-anathema",
+      "className": "Cleric",
+      "name": "Anathema",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Radiant Fire becomes a constant aura with Damage increased by 25%.\nIts duration is increased by 2 seconds per stack.",
+      "keywords": [],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232912.png"
+    },
+    {
+      "id": "cleric-aegis-chant",
+      "className": "Cleric",
+      "name": "Aegis Chant",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "The Litany Barrier is 9% of your Max Health per stack. While at max\nstacks, Blocking an attack spends all stacks.\nSpending Litany also grants the Barrier to Nearby allies.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Cleric/Screenshot 2026-12-20 232914.png"
+    },
+    {
+      "id": "crusader-circuit-breaker",
+      "className": "Crusader",
+      "name": "Circuit Breaker",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Interrupting an enemy grants 1 Stormstrike, 2 for Staggering it.",
+      "keywords": [
+        "Stormstrike"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232940.png"
+    },
+    {
+      "id": "crusader-break-their-will",
+      "className": "Crusader",
+      "name": "Break Their Will",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Staggering or Knocking Down an enemy applies Weak to it.",
+      "keywords": [
+        "Weak"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232942.png"
+    },
+    {
+      "id": "crusader-penitent-s-breath",
+      "className": "Crusader",
+      "name": "Penitent's Breath",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Staggering an enemy restores 50% of your Max Stamina. This can go above\nyour Max Stamina.",
+      "keywords": [],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232944.png"
+    },
+    {
+      "id": "crusader-divine-conduit",
+      "className": "Crusader",
+      "name": "Divine Conduit",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 400,
+      "description": "Spell hits create 1 Arc Charge near the target.",
+      "keywords": [
+        "Arc Charge"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232946.png"
+    },
+    {
+      "id": "crusader-storm-infusion",
+      "className": "Crusader",
+      "name": "Storm Infusion",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 500,
+      "description": "Gain Lightning Infusion.",
+      "keywords": [],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232948.png"
+    },
+    {
+      "id": "crusader-martyr-s-answer",
+      "className": "Crusader",
+      "name": "Martyr's Answer",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 550,
+      "description": "Being hit or Blocking an attack restores 1-25 Focus , based on the damage\ntaken.",
+      "keywords": [],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232950.png"
+    },
+    {
+      "id": "crusader-judgement",
+      "className": "Crusader",
+      "name": "Judgement",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 600,
+      "description": "Staggering an enemy applies Vulnerability to it.",
+      "keywords": [
+        "Vulnerability"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232952.png"
+    },
+    {
+      "id": "crusader-consecrated-ground",
+      "className": "Crusader",
+      "name": "Consecrated Ground",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 700,
+      "description": "Shocking an enemy creates Struck Earth beneath it for 3 seconds.",
+      "keywords": [
+        "Struck Earth"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232954.png"
+    },
+    {
+      "id": "crusader-divine-endurance",
+      "className": "Crusader",
+      "name": "Divine Endurance",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Gain 1 Max Stamina for every 3 Equipment Weight.",
+      "keywords": [],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232956.png"
+    },
+    {
+      "id": "crusader-hallowed-ground",
+      "className": "Crusader",
+      "name": "Hallowed Ground",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 900,
+      "description": "Staggering an enemy creates Struck Earth for 6 seconds.",
+      "keywords": [
+        "Struck Earth"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 232958.png"
+    },
+    {
+      "id": "crusader-purge-the-wicked",
+      "className": "Crusader",
+      "name": "Purge the Wicked",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Hits against enemies with at least 75% Poise Damage Stagger them.\nStaggering an enemy creates Struck Earth for 2 seconds.",
+      "keywords": [
+        "Struck Earth"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 233000.png"
+    },
+    {
+      "id": "crusader-herald-of-the-storm",
+      "className": "Crusader",
+      "name": "Herald of the Storm",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Staggering an enemy creates 3 Arc Charges around it.",
+      "keywords": [
+        "Arc Charge"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 233002.png"
+    },
+    {
+      "id": "crusader-storm-forged-harness",
+      "className": "Crusader",
+      "name": "Storm-Forged Harness",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "While wearing the same material in every armor slot, Interrupting an enemy\ncreates Struck Earth for 2 seconds.",
+      "keywords": [
+        "Struck Earth"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 233007.png"
+    },
+    {
+      "id": "crusader-battle-hymn",
+      "className": "Crusader",
+      "name": "Battle Hymn",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "Struck Earth lasts 2 seconds longer and grants Clarity to allies inside it, once\nevery 10 seconds per ally.",
+      "keywords": [
+        "Clarity"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 233009.png"
+    },
+    {
+      "id": "crusader-smiting-ground",
+      "className": "Crusader",
+      "name": "Smiting Ground",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Struck Earth is larger and deals 150% Lightning damage to enemies inside\nevery second, but lasts half as long.\nBB sni\n‘nq Too!",
+      "keywords": [],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 233011.png"
+    },
+    {
+      "id": "crusader-living-lightning",
+      "className": "Crusader",
+      "name": "Living Lightning",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Picking up an Arc Charge also grants 1 Living Lightning.\nLightning damage is increased by 5% per stack, and each stack deals 45%\nLightning damage to Nearby enemies every 4 seconds.\nMax 5 stacks.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Crusader/Screenshot 2026-12-20 233013.png"
+    },
+    {
+      "id": "cutthroat-parting-gift",
+      "className": "Cutthroat",
+      "name": "Parting Gift",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Attack hits and Spell hits have a 25% chance to attach 1 Pocket Bomb.",
+      "keywords": [
+        "Pocket Bomb"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (163).png"
+    },
+    {
+      "id": "cutthroat-cherry-on-top",
+      "className": "Cutthroat",
+      "name": "Cherry on Top",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Consuming Food grants a Barrier of 15% of your Max Health. This\nBarrier does not stack.",
+      "keywords": [],
+      "sourceImage": "Traits/Cutthroat/Screenshot (164).png"
+    },
+    {
+      "id": "cutthroat-dead-man-s-drop",
+      "className": "Cutthroat",
+      "name": "Dead Man's Drop",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "Perfect Dodges attach 1 Pocket Bomb to the attacker.",
+      "keywords": [
+        "Pocket Bomb"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (165).png"
+    },
+    {
+      "id": "cutthroat-liquid-courage",
+      "className": "Cutthroat",
+      "name": "Liquid Courage",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "Attack hits grant 1 Savor, 2 with a two-handed weapon.",
+      "keywords": [
+        "Savor"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (166).png"
+    },
+    {
+      "id": "cutthroat-powder-keg",
+      "className": "Cutthroat",
+      "name": "Powder Keg",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 600,
+      "description": "Bomb hits and Aimed Action hits attach 1 Pocket Bomb.",
+      "keywords": [
+        "Pocket Bomb"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (167).png"
+    },
+    {
+      "id": "cutthroat-sleight-of-hand",
+      "className": "Cutthroat",
+      "name": "Sleight of Hand",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Consumables have a 25% chance to not be spent.",
+      "keywords": [],
+      "sourceImage": "Traits/Cutthroat/Screenshot (168).png"
+    },
+    {
+      "id": "cutthroat-breaking-bread",
+      "className": "Cutthroat",
+      "name": "Breaking Bread",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Consuming Food grants 5 Savor. Using a Bomb grants 3 Savor.",
+      "keywords": [
+        "Savor"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (169).png"
+    },
+    {
+      "id": "cutthroat-on-the-house",
+      "className": "Cutthroat",
+      "name": "On the House",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 900,
+      "description": "Spells have a 20% chance to refund their Focus cost.",
+      "keywords": [],
+      "sourceImage": "Traits/Cutthroat/Screenshot (170).png"
+    },
+    {
+      "id": "cutthroat-light-the-fuse",
+      "className": "Cutthroat",
+      "name": "Light the Fuse",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "Parries attach 3 Pocket Bombs to the attacker.",
+      "keywords": [
+        "Pocket Bomb"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (171).png"
+    },
+    {
+      "id": "cutthroat-fool-s-fortune",
+      "className": "Cutthroat",
+      "name": "Fool's Fortune",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Attack hits have a 20% chance for a random effect, 40% with a two-handed\nweapon: 2 Pocket Bombs, 5 Savor, a Barrier of 15% of your Max Health,\nor Pocket Bomb on you that deals damage equal to 15% of your Max\nHealth.",
+      "keywords": [
+        "Pocket Bomb",
+        "Savor"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (172).png"
+    },
+    {
+      "id": "cutthroat-devil-s-brew",
+      "className": "Cutthroat",
+      "name": "Devil's Brew",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Spells grant 10 Savor, but cause Withdrawal.",
+      "keywords": [
+        "Savor",
+        "Withdrawal"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (173).png"
+    },
+    {
+      "id": "cutthroat-iron-stomach",
+      "className": "Cutthroat",
+      "name": "Iron Stomach",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "Blocking an attack grants 2 Savor.\nHealing Efficiency is increased by 10% and Damage Resistance is\nincreased by 5% for every 5 active Savor stacks.",
+      "keywords": [
+        "Savor"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (174).png"
+    },
+    {
+      "id": "cutthroat-addict",
+      "className": "Cutthroat",
+      "name": "Addict",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Savor can be activated at any number of stacks, and can still be gained while\nit is active. Running out of active Savor causes Withdrawal.",
+      "keywords": [
+        "Withdrawal"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (175).png"
+    },
+    {
+      "id": "cutthroat-unstable-reaction",
+      "className": "Cutthroat",
+      "name": "Unstable Reaction",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Pocket Bombs have a 50% chance to explode a second time.",
+      "keywords": [],
+      "sourceImage": "Traits/Cutthroat/Screenshot (176).png"
+    },
+    {
+      "id": "cutthroat-double-or-nothing",
+      "className": "Cutthroat",
+      "name": "Double or Nothing",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Activating Savor has a 50% chance to double its stacks. Otherwise, it causes\nWithdrawal.",
+      "keywords": [
+        "Withdrawal"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (177).png"
+    },
+    {
+      "id": "cutthroat-tainted-powder",
+      "className": "Cutthroat",
+      "name": "Tainted Powder",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Bomb damage has a 25% chance to apply Weak and a 25% chance to apply\nVulnerability.",
+      "keywords": [
+        "Weak",
+        "Vulnerability"
+      ],
+      "sourceImage": "Traits/Cutthroat/Screenshot (178).png"
+    },
+    {
+      "id": "dragoon-spear-s-reach",
+      "className": "Dragoon",
+      "name": "Spear's Reach",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Rune Attack hits from 6 units away and Aimed Action hits grant Spear's\nReach.",
+      "keywords": [
+        "Spear's Reach"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (99).png"
+    },
+    {
+      "id": "dragoon-windstep",
+      "className": "Dragoon",
+      "name": "Windstep",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Perfect Dodges grant 3 Slipstream.",
+      "keywords": [
+        "Slipstream"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (100).png"
+    },
+    {
+      "id": "dragoon-thunder-veil",
+      "className": "Dragoon",
+      "name": "Thunder Veil",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "While out of combat, gain Spear's Reach.\nSpear's Reach also grants Lightning Infusion.",
+      "keywords": [
+        "Spear's Reach"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (101).png"
+    },
+    {
+      "id": "dragoon-wind-shear",
+      "className": "Dragoon",
+      "name": "Wind Shear",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 400,
+      "description": "Ranged Attack hits grant 1 Slipstream. Reaching 6 stacks spends them all to\ngrant Aegis Strike.",
+      "keywords": [
+        "Slipstream",
+        "Aegis Strike"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (102).png"
+    },
+    {
+      "id": "dragoon-stormborne",
+      "className": "Dragoon",
+      "name": "Stormborne",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "Aimed Action hits create 2 Stormlances. Killing an enemy with an Aimed\nAction creates Max Stormlances.",
+      "keywords": [
+        "Stormlance"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (103).png"
+    },
+    {
+      "id": "dragoon-failsafe-landing",
+      "className": "Dragoon",
+      "name": "Failsafe Landing",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 600,
+      "description": "Dodge window is increased by 25%. Perfect Dodges grant Spear's Reach.",
+      "keywords": [
+        "Spear's Reach"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (104).png"
+    },
+    {
+      "id": "dragoon-tailwind",
+      "className": "Dragoon",
+      "name": "Tailwind",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Rune Attacks grant 3 Slipstream. Your other actions have Stamina Cost\nreduced by 2% per stack.\nBeing hit removes 3 Slipstream.",
+      "keywords": [
+        "Slipstream"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (105).png"
+    },
+    {
+      "id": "dragoon-aiming-discipline",
+      "className": "Dragoon",
+      "name": "Aiming Discipline",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 700,
+      "description": "Attack hits grant 2 Aim. Rune Attack hits and Aimed Action hits grant 4 Aim.",
+      "keywords": [
+        "Aim"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (106).png"
+    },
+    {
+      "id": "dragoon-feint-and-counter",
+      "className": "Dragoon",
+      "name": "Feint and Counter",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Max Stormlances is increased by 1.\nFor 3 seconds after a Perfect Dodge, your next hit creates 2 Stormlances.",
+      "keywords": [
+        "Stormlance"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (107).png"
+    },
+    {
+      "id": "dragoon-studied-kill",
+      "className": "Dragoon",
+      "name": "Studied Kill",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 800,
+      "description": "After 2 seconds with no enemy Nearby, Aimed Actions have Damage\nincreased by 15% and Focus Cost reduced by 10%.\nStormlances count as Aimed Actions, but don't create new Stormlances.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (108).png"
+    },
+    {
+      "id": "dragoon-death-from-above",
+      "className": "Dragoon",
+      "name": "Death from Above",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 900,
+      "description": "Spell hits with a Focus Cost of 100 call down a delayed strike on the target\nthat deals 100% base Lightning damage per Max Stormlance.",
+      "keywords": [
+        "Stormlance"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (109).png"
+    },
+    {
+      "id": "dragoon-slipstream-reversal",
+      "className": "Dragoon",
+      "name": "Slipstream Reversal",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "While in combat with no enemy Nearby, gain Slipstream every 2 seconds.\nBasic Attacks spend 3 Slipstream to grant Spear's Reach.",
+      "keywords": [
+        "Spear's Reach",
+        "Slipstream",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (110).png"
+    },
+    {
+      "id": "dragoon-distance-discipline",
+      "className": "Dragoon",
+      "name": "Distance Discipline",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "Max Stormlances is increased by 1.\nAimed Actions have Damage increased by up to 30%, based on distance to\nthe target.",
+      "keywords": [],
+      "sourceImage": "Traits/Dragoon/Screenshot (111).png"
+    },
+    {
+      "id": "dragoon-measured-thrust",
+      "className": "Dragoon",
+      "name": "Measured Thrust",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Parries no longer remove Spear's Reach.\nThey also create 2 Stormlances and launch all your current Stormlances at\nthe attacker.",
+      "keywords": [
+        "Stormlance"
+      ],
+      "sourceImage": "Traits/Dragoon/Screenshot (112).png"
+    },
+    {
+      "id": "dragoon-skybreaker",
+      "className": "Dragoon",
+      "name": "Skybreaker",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Your next Ranged Attack or Aimed Action also has Damage increased by\n5% per Slipstream stack and spends all Slipstream.",
+      "keywords": [],
+      "sourceImage": "Traits/Dragoon/Screenshot (113).png"
+    },
+    {
+      "id": "dragoon-slipstream-recovery",
+      "className": "Dragoon",
+      "name": "Slipstream Recovery",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Slipstream, Stamina Regeneration is increased by 50%.",
+      "keywords": [],
+      "sourceImage": "Traits/Dragoon/Screenshot (114).png"
+    },
+    {
+      "id": "fencer-probing-thrust",
+      "className": "Fencer",
+      "name": "Probing Thrust",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Attack hits apply 1 Needle Thread.",
+      "keywords": [
+        "Needle Thread"
+      ],
+      "sourceImage": "Traits/Fencer/Screenshot (179).png"
+    },
+    {
+      "id": "fencer-keen-eye",
+      "className": "Fencer",
+      "name": "Keen Eye",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 250,
+      "description": "‘ Parry window is increased by 15%.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (180).png"
+    },
+    {
+      "id": "fencer-light-footwork",
+      "className": "Fencer",
+      "name": "Light Footwork",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 350,
+      "description": "While your Health is above 90%, Stamina Regeneration is increased by\n15%.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (181).png"
+    },
+    {
+      "id": "fencer-slip-the-blade",
+      "className": "Fencer",
+      "name": "Slip the Blade",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 400,
+      "description": "Perfect Dodges grant 1 Counterstrike.",
+      "keywords": [
+        "Counterstrike"
+      ],
+      "sourceImage": "Traits/Fencer/Screenshot (182).png"
+    },
+    {
+      "id": "fencer-measured-reply",
+      "className": "Fencer",
+      "name": "Measured Reply",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "For 4 seconds after hitting an enemy, Parries fill the attacker's Needle Thread.",
+      "keywords": [
+        "Needle Thread"
+      ],
+      "sourceImage": "Traits/Fencer/Screenshot (183).png"
+    },
+    {
+      "id": "fencer-stop-hit",
+      "className": "Fencer",
+      "name": "Stop Hit",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Perfect Charged Attack hits grant 1 Counterstrike.",
+      "keywords": [
+        "Counterstrike"
+      ],
+      "sourceImage": "Traits/Fencer/Screenshot (184).png"
+    },
+    {
+      "id": "fencer-cutting-reply",
+      "className": "Fencer",
+      "name": "Cutting Reply",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Parries deal 80% base Retaliation damage to the attacker.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (185).png"
+    },
+    {
+      "id": "fencer-still-mind",
+      "className": "Fencer",
+      "name": "Still Mind",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Parries restore 20% of your Max Focus.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (186).png"
+    },
+    {
+      "id": "fencer-answering-steel",
+      "className": "Fencer",
+      "name": "Answering Steel",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 900,
+      "description": "For 2 seconds after a Parry, your next hit fills the target's Needle Thread.",
+      "keywords": [
+        "Needle Thread"
+      ],
+      "sourceImage": "Traits/Fencer/Screenshot (187).png"
+    },
+    {
+      "id": "fencer-unbroken-advance",
+      "className": "Fencer",
+      "name": "Unbroken Advance",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "For 5 seconds after a Parry, Attack hits apply 3 Needle Thread.",
+      "keywords": [
+        "Needle Thread"
+      ],
+      "sourceImage": "Traits/Fencer/Screenshot (188).png"
+    },
+    {
+      "id": "fencer-razor-s-edge",
+      "className": "Fencer",
+      "name": "Razor's Edge",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Parries grant Damage increased by 10%. Max 3 stacks.\nBeing hit or Blocking an attack removes all stacks.\n‘ Parry window is reduced by 15%.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (189).png"
+    },
+    {
+      "id": "fencer-time-thrust",
+      "className": "Fencer",
+      "name": "Time Thrust",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1150,
+      "description": "Parries grant 2 Counterstrike.",
+      "keywords": [
+        "Counterstrike"
+      ],
+      "sourceImage": "Traits/Fencer/Screenshot (190).png"
+    },
+    {
+      "id": "fencer-through-the-guard",
+      "className": "Fencer",
+      "name": "Through the Guard",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "After a Counterstrike, your next hit becomes a Critical Hit with Critical\nDamage increased by 100%.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (191).png"
+    },
+    {
+      "id": "fencer-runic-counter",
+      "className": "Fencer",
+      "name": "Runic Counter",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Counterstrike also works during your Spells and always deals 200% base\nRetaliation damage to the attacker.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (192).png"
+    },
+    {
+      "id": "fencer-mortal-point",
+      "className": "Fencer",
+      "name": "Mortal Point",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Only Parries spend Needle Thread, killing enemies whose Health is below\n20%.\nBosses take 350% base Retaliation damage instead.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (193).png"
+    },
+    {
+      "id": "fencer-unbroken-flow",
+      "className": "Fencer",
+      "name": "Unbroken Flow",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "After each Needle Thread spend, later spends have base Damage\nincreased by 50%, up to 150%, and you apply double the Needle Thread.\nBeing hit or Blocking an attack resets the bonus.",
+      "keywords": [],
+      "sourceImage": "Traits/Fencer/Screenshot (194).png"
+    },
+    {
+      "id": "frost-mage-shatter-into-pieces",
+      "className": "Frost mage",
+      "name": "Shatter Into Pieces",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Every 50% of Frost buildup you apply creates 1 Ice Shard near the target.",
+      "keywords": [
+        "Ice Shard"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (275).png"
+    },
+    {
+      "id": "frost-mage-veil-of-rime",
+      "className": "Frost mage",
+      "name": "Veil of Rime",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "While no enemy is Nearby, Skill hits grant a Barrier of 3% of your Max\nHealth, up to 10%.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (276).png"
+    },
+    {
+      "id": "frost-mage-stillness",
+      "className": "Frost mage",
+      "name": "Stillness",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Affliction Buildup is increased by 25%.",
+      "keywords": [],
+      "sourceImage": "Traits/Frost mage/Screenshot (277).png"
+    },
+    {
+      "id": "frost-mage-glacial-echo",
+      "className": "Frost mage",
+      "name": "Glacial Echo",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 400,
+      "description": "Spell hits against Frozen enemies create 3 Ice Shards near the target.",
+      "keywords": [
+        "Ice Shard"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (278).png"
+    },
+    {
+      "id": "frost-mage-frost-trail",
+      "className": "Frost mage",
+      "name": "Frost Trail",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "Perfect Dodges create 2 Ice Shards around you.",
+      "keywords": [
+        "Ice Shard"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (279).png"
+    },
+    {
+      "id": "frost-mage-creeping-frost",
+      "className": "Frost mage",
+      "name": "Creeping Frost",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Freezing an enemy creates 1 Black Ice beneath you.",
+      "keywords": [
+        "Black Ice"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (280).png"
+    },
+    {
+      "id": "frost-mage-winter-s-calm",
+      "className": "Frost mage",
+      "name": "Winter's Calm",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Freezing an enemy restores 25 Focus",
+      "keywords": [],
+      "sourceImage": "Traits/Frost mage/Screenshot (281).png"
+    },
+    {
+      "id": "frost-mage-cold-discipline",
+      "className": "Frost mage",
+      "name": "Cold Discipline",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Damage Resistance is increased by 5% for every 75 Max Focus",
+      "keywords": [],
+      "sourceImage": "Traits/Frost mage/Screenshot (282).png"
+    },
+    {
+      "id": "frost-mage-no-rest-in-winter",
+      "className": "Frost mage",
+      "name": "No Rest in Winter",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 900,
+      "description": "Spells that cost 50 or more Focus create 1 Black Ice beneath you.",
+      "keywords": [
+        "Black Ice"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (283).png"
+    },
+    {
+      "id": "frost-mage-shardstorm",
+      "className": "Frost mage",
+      "name": "Shardstorm",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Every 33% of Frost buildup you apply creates 1 Ice Shard near the target.\nSpell hits also create 1 Ice Shard.",
+      "keywords": [
+        "Ice Shard"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (284).png"
+    },
+    {
+      "id": "frost-mage-glacier-hoard",
+      "className": "Frost mage",
+      "name": "Glacier Hoard",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Every 25 Focus spent creates 1 Ice Shard around you.\nSpells have Focus Cost increased by 10%.",
+      "keywords": [
+        "Ice Shard"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (285).png"
+    },
+    {
+      "id": "frost-mage-heart-of-winter",
+      "className": "Frost mage",
+      "name": "Heart of Winter",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1150,
+      "description": "Your Focus absorbs up to 25% of every hit you take.\nFocus Gain is reduced by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Frost mage/Screenshot (286).png"
+    },
+    {
+      "id": "frost-mage-eternal-winter",
+      "className": "Frost mage",
+      "name": "Eternal Winter",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "While in combat, every 4 seconds without being hit creates 1 Black Ice\nbeneath you.\nBeing hit removes all Black Ice.",
+      "keywords": [
+        "Black Ice"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (287).png"
+    },
+    {
+      "id": "frost-mage-rime-harvest",
+      "className": "Frost mage",
+      "name": "Rime Harvest",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Consuming an Ice Shard also grants 1 Frostplate.",
+      "keywords": [
+        "Frostplate"
+      ],
+      "sourceImage": "Traits/Frost mage/Screenshot (288).png"
+    },
+    {
+      "id": "frost-mage-frostburst",
+      "className": "Frost mage",
+      "name": "Frostburst",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Enemies stepping on your Ice Shards create a bigger explosion that deals\n225% base Ice damage to enemies hit.",
+      "keywords": [],
+      "sourceImage": "Traits/Frost mage/Screenshot (289).png"
+    },
+    {
+      "id": "frost-mage-thin-ice",
+      "className": "Frost mage",
+      "name": "Thin Ice",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Each Black Ice stack deals 20% Ice damage to enemies on it every second.",
+      "keywords": [],
+      "sourceImage": "Traits/Frost mage/Screenshot (290).png"
+    },
+    {
+      "id": "guardian-steady-cadence",
+      "className": "Guardian",
+      "name": "Steady Cadence",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Attack hits grant 1 Aegis.",
+      "keywords": [
+        "Aegis"
+      ],
+      "sourceImage": "Traits/Guardian/Screenshot (115).png"
+    },
+    {
+      "id": "guardian-consecrated-mail",
+      "className": "Guardian",
+      "name": "Consecrated Mail",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Gain a Barrier of 1% of your Max Health every second, up to 10%.",
+      "keywords": [],
+      "sourceImage": "Traits/Guardian/Screenshot (116).png"
+    },
+    {
+      "id": "guardian-hallowed-guard",
+      "className": "Guardian",
+      "name": "Hallowed Guard",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Blocked hits have Damage reduced by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Guardian/Screenshot (117).png"
+    },
+    {
+      "id": "guardian-suppress",
+      "className": "Guardian",
+      "name": "Suppress",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "Attack hits that Interrupt an enemy deal an extra 30% base damage.",
+      "keywords": [],
+      "sourceImage": "Traits/Guardian/Screenshot (118).png"
+    },
+    {
+      "id": "guardian-aegis-charge",
+      "className": "Guardian",
+      "name": "Aegis Charge",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 600,
+      "description": "Blocking an attack grants 2 Aegis.",
+      "keywords": [
+        "Aegis"
+      ],
+      "sourceImage": "Traits/Guardian/Screenshot (119).png"
+    },
+    {
+      "id": "guardian-magnificent-sword",
+      "className": "Guardian",
+      "name": "Magnificent Sword",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "While at full Health, Critical Damage is increased by 30%.",
+      "keywords": [],
+      "sourceImage": "Traits/Guardian/Screenshot (120).png"
+    },
+    {
+      "id": "guardian-answering-blow",
+      "className": "Guardian",
+      "name": "Answering Blow",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 700,
+      "description": "Charged Attack hits become Aegis Strikes for 4 seconds after a Block, Parry\nor Perfect Dodge.",
+      "keywords": [
+        "Aegis"
+      ],
+      "sourceImage": "Traits/Guardian/Screenshot (121).png"
+    },
+    {
+      "id": "guardian-take-the-weight",
+      "className": "Guardian",
+      "name": "Take the Weight",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "With a shield equipped, Blocking an attack grants 1 Retribution for every 4%\nof your Max Health in damage blocked. Parries grant 2 Retribution for every 2%.",
+      "keywords": [
+        "Retribution"
+      ],
+      "sourceImage": "Traits/Guardian/Screenshot (122).png"
+    },
+    {
+      "id": "guardian-smite-the-fallen",
+      "className": "Guardian",
+      "name": "Smite the Fallen",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 850,
+      "description": "While at full Health, Attack hits grant 1 Aegis, 2 for a Charged Attack and 3 for\na Perfect Charged Attack.",
+      "keywords": [
+        "Aegis"
+      ],
+      "sourceImage": "Traits/Guardian/Screenshot (123).png"
+    },
+    {
+      "id": "guardian-holy-step",
+      "className": "Guardian",
+      "name": "Holy Step",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 900,
+      "description": "Perfect Dodges grant 1 Mend.",
+      "keywords": [
+        "Mend"
+      ],
+      "sourceImage": "Traits/Guardian/Screenshot (124).png"
+    },
+    {
+      "id": "guardian-sworn-shield",
+      "className": "Guardian",
+      "name": "Sworn Shield",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "With a shield equipped, Parries grant 4 Aegis.",
+      "keywords": [
+        "Aegis"
+      ],
+      "sourceImage": "Traits/Guardian/Screenshot (125).png"
+    },
+    {
+      "id": "guardian-guardian-angel",
+      "className": "Guardian",
+      "name": "Guardian Angel",
+      "tier": 3,
+      "type": "Utility",
+      "cost": null,
+      "description": "Reaching Low Health grants a Barrier of 50% of your Max Health until\ncombat ends, once every 3 minutes.",
+      "keywords": [],
+      "sourceImage": "Traits/Guardian/Screenshot (126).png"
+    },
+    {
+      "id": "guardian-shield-doctrine",
+      "className": "Guardian",
+      "name": "Shield Doctrine",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "Light Shield: Blocking an attack restores 50 Focus, once every 10 seconds.\nMedium Shield: Blocking an attack grants a Barrier of 10% of your Max\nHealth, once every 10 seconds.\nGreat Shield: Blocking an attack grants 5 Retribution, and you can move while\nBlocking.",
+      "keywords": [
+        "Retribution"
+      ],
+      "sourceImage": "Traits/Guardian/Screenshot (127).png"
+    },
+    {
+      "id": "guardian-divine-repulse",
+      "className": "Guardian",
+      "name": "Divine Repulse",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "While at 4 or more Aegis, Parries Knock Down the attacker and deal 100%\nbase Retaliation damage to it.",
+      "keywords": [],
+      "sourceImage": "Traits/Guardian/Screenshot (128).png"
+    },
+    {
+      "id": "guardian-divine-retribution",
+      "className": "Guardian",
+      "name": "Divine Retribution",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Only Spell hits unleash Retribution, calling a bolt from the sky on the target\nthat deals 15% Lightning V Retaliation damage per stack.",
+      "keywords": [],
+      "sourceImage": "Traits/Guardian/Screenshot (129).png"
+    },
+    {
+      "id": "guardian-hallowed-bulwark",
+      "className": "Guardian",
+      "name": "Hallowed Bulwark",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Unleashing 15 Retribution also grants a Barrier of 15% of Max Health to\nyou and allies within 5 units.",
+      "keywords": [],
+      "sourceImage": "Traits/Guardian/Screenshot (130).png"
+    },
+    {
+      "id": "harbinger-putrescence",
+      "className": "Harbinger",
+      "name": "Putrescence",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Hits grant 10 Pestilence, 15 for a Charged Attack.\nWith a two-handed weapon: 20, and 30 for a Charged Attack.",
+      "keywords": [
+        "Pestilence"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (227).png"
+    },
+    {
+      "id": "harbinger-grave-debt",
+      "className": "Harbinger",
+      "name": "Grave Debt",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "For 3 seconds after being hit, hits against the attacker heal Health equal to\n30% of the damage taken.",
+      "keywords": [],
+      "sourceImage": "Traits/Harbinger/Screenshot (228).png"
+    },
+    {
+      "id": "harbinger-last-rites",
+      "className": "Harbinger",
+      "name": "Last Rites",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Fatalities heal 15% of your Max Health.",
+      "keywords": [],
+      "sourceImage": "Traits/Harbinger/Screenshot (229).png"
+    },
+    {
+      "id": "harbinger-grave-thirst",
+      "className": "Harbinger",
+      "name": "Grave Thirst",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 400,
+      "description": "Gain Vampirism.",
+      "keywords": [
+        "Vampirism"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (230).png"
+    },
+    {
+      "id": "harbinger-vigor-mortis",
+      "className": "Harbinger",
+      "name": "Vigor Mortis",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 450,
+      "description": "Gain Plague Infusion.",
+      "keywords": [],
+      "sourceImage": "Traits/Harbinger/Screenshot (231).png"
+    },
+    {
+      "id": "harbinger-grave-hunger",
+      "className": "Harbinger",
+      "name": "Grave Hunger",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "Basic Attacks and Charged Attacks grant 10 Soul, but cost 2% of your Max\nHealth.",
+      "keywords": [
+        "Soul"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (232).png"
+    },
+    {
+      "id": "harbinger-mortification",
+      "className": "Harbinger",
+      "name": "Mortification",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 550,
+      "description": "Every 1% of your Max Health lost grants 2 Soul.",
+      "keywords": [
+        "Soul"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (233).png"
+    },
+    {
+      "id": "harbinger-deathwatch",
+      "className": "Harbinger",
+      "name": "Deathwatch",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 600,
+      "description": "Fatalities grant 50 Soul.",
+      "keywords": [
+        "Soul"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (234).png"
+    },
+    {
+      "id": "harbinger-carrion-air",
+      "className": "Harbinger",
+      "name": "Carrion Air",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 850,
+      "description": "While an enemy is Nearby, gain 5 Pestilence every second.",
+      "keywords": [
+        "Pestilence",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (235).png"
+    },
+    {
+      "id": "harbinger-festering",
+      "className": "Harbinger",
+      "name": "Festering",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Perfect Charged Attack hits grant 40 Pestilence.",
+      "keywords": [
+        "Pestilence"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (236).png"
+    },
+    {
+      "id": "harbinger-plague-wind",
+      "className": "Harbinger",
+      "name": "Plague Wind",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Every 10 Focus spent grants 10 Pestilence, but costs 1% of your Max\nHealth.",
+      "keywords": [
+        "Pestilence"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (237).png"
+    },
+    {
+      "id": "harbinger-harrowing",
+      "className": "Harbinger",
+      "name": "Harrowing",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1150,
+      "description": "While in combat and below 70% of your Max Health, gain 8 Soul every\nsecond.\nDamage Resistance is increased by 0.2%-20%, based on Soul stacks.",
+      "keywords": [
+        "Soul"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (238).png"
+    },
+    {
+      "id": "harbinger-reap-what-you-sow",
+      "className": "Harbinger",
+      "name": "Reap What You Sow",
+      "tier": 4,
+      "type": "Offensive",
+      "cost": 1200,
+      "description": "Spell hits consume all Infection. Consuming an Infected enemy grants 100 Soul",
+      "keywords": [
+        "Soul"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (239).png"
+    },
+    {
+      "id": "harbinger-reaper-s-shroud",
+      "className": "Harbinger",
+      "name": "Reaper's Shroud",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Max Pestilence is increased by 50 and it executes enemies whose Health\nis below 1% for every 20 stacks.",
+      "keywords": [],
+      "sourceImage": "Traits/Harbinger/Screenshot (240).png"
+    },
+    {
+      "id": "harbinger-feed-it-with-my-own-flesh",
+      "className": "Harbinger",
+      "name": "Feed It with My Own Flesh",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Pestilence has Damage increased by 50%. While an enemy is Nearby,\nPestilence never fades, but drains 1% of your Max Health every second.\nThis cannot kill you.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (241).png"
+    },
+    {
+      "id": "harbinger-wasting-plague",
+      "className": "Harbinger",
+      "name": "Wasting Plague",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at 100 or more Pestilence: Lifesteal is increased by 15% and hits\napply Weak.",
+      "keywords": [
+        "Weak"
+      ],
+      "sourceImage": "Traits/Harbinger/Screenshot (242).png"
+    },
+    {
+      "id": "knight-long-edge",
+      "className": "Knight",
+      "name": "Long Edge",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Attack hits grant 1 Unyielding, 2 with a two-handed weapon.",
+      "keywords": [
+        "Unyielding"
+      ],
+      "sourceImage": "Traits/Knight/Screenshot (131).png"
+    },
+    {
+      "id": "knight-unbreakable",
+      "className": "Knight",
+      "name": "Unbreakable",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": null,
+      "description": "Damage Resistance is increased by 10%.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (132).png"
+    },
+    {
+      "id": "knight-second-wind",
+      "className": "Knight",
+      "name": "Second Wind",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Once every 60 seconds, reaching Low Health heals 25% of your Max\nHealth over 3 seconds.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (133).png"
+    },
+    {
+      "id": "knight-pike-breaker",
+      "className": "Knight",
+      "name": "Pike Breaker",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 400,
+      "description": "While in combat with 2 or more enemies, gain Bastion.",
+      "keywords": [
+        "Bastion"
+      ],
+      "sourceImage": "Traits/Knight/Screenshot (134).png"
+    },
+    {
+      "id": "knight-dig-in",
+      "className": "Knight",
+      "name": "Dig in",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "Becoming Overexerted grants Bastion.",
+      "keywords": [
+        "Bastion"
+      ],
+      "sourceImage": "Traits/Knight/Screenshot (135).png"
+    },
+    {
+      "id": "knight-answering-cut",
+      "className": "Knight",
+      "name": "Answering Cut",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Charged Attacks have Damage increased by 10%.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (136).png"
+    },
+    {
+      "id": "knight-heavy-plate",
+      "className": "Knight",
+      "name": "Heavy Plate",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Damage Resistance is increased by 2% for every 30 Weight , up to 10%.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (137).png"
+    },
+    {
+      "id": "knight-crossguard",
+      "className": "Knight",
+      "name": "Crossguard",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Parry attempts grant Bastion for 2 seconds. Parries grant 6 Unyielding.",
+      "keywords": [
+        "Bastion",
+        "Unyielding"
+      ],
+      "sourceImage": "Traits/Knight/Screenshot (138).png"
+    },
+    {
+      "id": "knight-murder-stroke",
+      "className": "Knight",
+      "name": "Murder Stroke",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "Charged Attack hits grant 1 Unyielding, 2 with a two-handed weapon.\nAfter unleashing Unyielding, your next Charged Attack has Damage\nincreased by 10%.",
+      "keywords": [
+        "Unyielding"
+      ],
+      "sourceImage": "Traits/Knight/Screenshot (139).png"
+    },
+    {
+      "id": "knight-full-swing",
+      "className": "Knight",
+      "name": "Full Swing",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Charged Attacks grant a Barrier of 15% of your Max Health until the\nattack ends.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (140).png"
+    },
+    {
+      "id": "knight-groundbreaker",
+      "className": "Knight",
+      "name": "Groundbreaker",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 900,
+      "description": "Charged Attack hits create a shockwave that deals 60% Physical damage to\nenemies around the impact.\nCharged Attacks have Wind-up Duration increased by 33%.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (141).png"
+    },
+    {
+      "id": "knight-iron-will",
+      "className": "Knight",
+      "name": "Iron Will",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Damage Resistance is increased by 3% for every 10% of Max Health\nmissing.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (142).png"
+    },
+    {
+      "id": "knight-complete-harness",
+      "className": "Knight",
+      "name": "Complete Harness",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "While wearing full Plate, Barrier gain is increased by 20%.\nWhile also in combat, gain 1 Unyielding every 4 seconds.",
+      "keywords": [
+        "Unyielding"
+      ],
+      "sourceImage": "Traits/Knight/Screenshot (143).png"
+    },
+    {
+      "id": "knight-juggernaut",
+      "className": "Knight",
+      "name": "Juggernaut",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While the Unyielding Barrier lasts, Attack damage is increased by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (144).png"
+    },
+    {
+      "id": "knight-rebuke",
+      "className": "Knight",
+      "name": "Rebuke",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Parry attempts that unleash Unyielding create a shockwave that deals IOO%\ndamage and Light Poise Damage to enemies hit.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (145).png"
+    },
+    {
+      "id": "knight-colossus",
+      "className": "Knight",
+      "name": "Colossus",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Max Unyielding is increased by 2.\nThe Unyielding Barrier is 30% of your Max Health. If it ends with\nBarrier left, heal 10% of your Max Health.",
+      "keywords": [],
+      "sourceImage": "Traits/Knight/Screenshot (146).png"
+    },
+    {
+      "id": "marauder-glacial-charge",
+      "className": "Marauder",
+      "name": "Glacial Charge",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Every 3 Basic Attack hits grant 1 Winter's Bite.",
+      "keywords": [
+        "Winter's Bite"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (83).png"
+    },
+    {
+      "id": "marauder-rimeskin",
+      "className": "Marauder",
+      "name": "Rimeskin",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Being hit or Blocking a hit grants Fervor.",
+      "keywords": [
+        "Fervor"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (84).png"
+    },
+    {
+      "id": "marauder-frost-rites",
+      "className": "Marauder",
+      "name": "Frost Rites",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Spells grant 3 Frostplate.",
+      "keywords": [
+        "Frostplate"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (85).png"
+    },
+    {
+      "id": "marauder-rime-shell",
+      "className": "Marauder",
+      "name": "Rime Shell",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 400,
+      "description": "Freezing an enemy grants a Barrier of 10% of your Max Health.",
+      "keywords": [],
+      "sourceImage": "Traits/Marauder/Screenshot (86).png"
+    },
+    {
+      "id": "marauder-king",
+      "className": "Marauder",
+      "name": "King",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 500,
+      "description": "Gain Ice Infusion.",
+      "keywords": [],
+      "sourceImage": "Traits/Marauder/Screenshot (87).png"
+    },
+    {
+      "id": "marauder-winter-king",
+      "className": "Marauder",
+      "name": "Winter King",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Shattering an enemy creates 3 Ice Shards around it.",
+      "keywords": [
+        "Shatter",
+        "Ice Shard"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (88).png"
+    },
+    {
+      "id": "marauder-frozen-bulwark",
+      "className": "Marauder",
+      "name": "Frozen Bulwark",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Perfect Dodges and Blocking an attack grant 2 Frostplate.",
+      "keywords": [
+        "Frostplate"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (89).png"
+    },
+    {
+      "id": "marauder-cold-blood",
+      "className": "Marauder",
+      "name": "Cold Blood",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "Shattering an enemy grants 3 Winter's Bite.",
+      "keywords": [
+        "Winter's Bite",
+        "Shatter"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (90).png"
+    },
+    {
+      "id": "marauder-rime-crown",
+      "className": "Marauder",
+      "name": "Rime Crown",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 900,
+      "description": "While in combat and wearing the same material in every armor slot, gain 1\nFrostplate every 2 seconds.",
+      "keywords": [
+        "Frostplate"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (91).png"
+    },
+    {
+      "id": "marauder-frostforged",
+      "className": "Marauder",
+      "name": "Frostforged",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Charged Attacks always gain the Winter's Bite bonus without spending\nWinter's Bite.",
+      "keywords": [
+        "Winter's Bite"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (92).png"
+    },
+    {
+      "id": "marauder-wolf-of-winter",
+      "className": "Marauder",
+      "name": "Wolf of Winter",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1050,
+      "description": "While your weapon has no elemental infusion, Physical hits grant 1 Winter's\nBite.",
+      "keywords": [
+        "Winter's Bite"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (93).png"
+    },
+    {
+      "id": "marauder-avalanche",
+      "className": "Marauder",
+      "name": "Avalanche",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Shattering an enemy deals 200% base Ice damage to enemies around it.",
+      "keywords": [
+        "Shatter"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (94).png"
+    },
+    {
+      "id": "marauder-savage-winter",
+      "className": "Marauder",
+      "name": "Savage Winter",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "Being hit grants 2 Savagery.\nYour Savagery grants Ice damage instead of Physical damage.",
+      "keywords": [
+        "Savagery"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (95).png"
+    },
+    {
+      "id": "marauder-shed-winter",
+      "className": "Marauder",
+      "name": "Shed Winter",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Losing Frostplate creates 3 Ice Shards around you.\nEach stack lost deals 50% base Ice damage to enemies around you.",
+      "keywords": [
+        "Ice Shard"
+      ],
+      "sourceImage": "Traits/Marauder/Screenshot (96).png"
+    },
+    {
+      "id": "marauder-glacial-heart",
+      "className": "Marauder",
+      "name": "Glacial Heart",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Shattering an enemy grants a Barrier of 2% of your Max Health per\nFrostplate stack, up to 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Marauder/Screenshot (97).png"
+    },
+    {
+      "id": "marauder-winter-s-mantle",
+      "className": "Marauder",
+      "name": "Winter's Mantle",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Ice damage is increased by an extra 4% per Frostplate stack.",
+      "keywords": [],
+      "sourceImage": "Traits/Marauder/Screenshot (98).png"
+    },
+    {
+      "id": "monk-way-of-the-fist",
+      "className": "Monk",
+      "name": "Way of the Fist",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Attack hits grant 2 Combo.",
+      "keywords": [
+        "Combo"
+      ],
+      "sourceImage": "Traits/Monk/Screenshot (3).png"
+    },
+    {
+      "id": "monk-second-breath",
+      "className": "Monk",
+      "name": "Second Breath",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Perfect Dodges and Parries restore 20 Stamina .",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (4).png"
+    },
+    {
+      "id": "monk-one-two",
+      "className": "Monk",
+      "name": "One-Two",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 350,
+      "description": "After completing a Basic Attack chain, your next Skill has 4 Damage increased\nby 50%.",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (5).png"
+    },
+    {
+      "id": "monk-unbroken-form",
+      "className": "Monk",
+      "name": "Unbroken Form",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 400,
+      "description": "While in combat, Attack hits grant a Barrier of 2% of your Max Health, up\nto 10%.",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (6).png"
+    },
+    {
+      "id": "monk-counterflow",
+      "className": "Monk",
+      "name": "Counterflow",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "For 3 seconds after a Perfect Dodge, Attack hits grant 2 extra Combo.",
+      "keywords": [
+        "Combo"
+      ],
+      "sourceImage": "Traits/Monk/Screenshot (7).png"
+    },
+    {
+      "id": "monk-cadence",
+      "className": "Monk",
+      "name": "Cadence",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Attack hits grant 1 Cadence.",
+      "keywords": [
+        "Cadence"
+      ],
+      "sourceImage": "Traits/Monk/Screenshot (8).png"
+    },
+    {
+      "id": "monk-rushing-water",
+      "className": "Monk",
+      "name": "Rushing Water",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "After a Spell, your next 2 Attacks have Attack Speed increased by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (9).png"
+    },
+    {
+      "id": "monk-open-palm",
+      "className": "Monk",
+      "name": "Open Palm",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Parries grant 4 Cadence.",
+      "keywords": [
+        "Cadence"
+      ],
+      "sourceImage": "Traits/Monk/Screenshot (10).png"
+    },
+    {
+      "id": "monk-wind-walker",
+      "className": "Monk",
+      "name": "Wind Walker",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 900,
+      "description": "While your Weight is below 60, Attack hits grant 1 Cadence.",
+      "keywords": [
+        "Cadence"
+      ],
+      "sourceImage": "Traits/Monk/Screenshot (11).png"
+    },
+    {
+      "id": "monk-master-of-forms",
+      "className": "Monk",
+      "name": "Master of Forms",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Attack hits, Skill hits and Spell hits grant 2 Combo.\nBeing hit removes all Combo.",
+      "keywords": [
+        "Combo"
+      ],
+      "sourceImage": "Traits/Monk/Screenshot (12).png"
+    },
+    {
+      "id": "monk-still-water",
+      "className": "Monk",
+      "name": "Still Water",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "Parries grant 6 Combo.",
+      "keywords": [
+        "Combo"
+      ],
+      "sourceImage": "Traits/Monk/Screenshot (13).png"
+    },
+    {
+      "id": "monk-unbroken-chain",
+      "className": "Monk",
+      "name": "Unbroken Chain",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1150,
+      "description": "While in combat, Skill hits and Spell hits grant Damage increased by 3%, up\nto 15%.\nBeing hit resets the bonus.",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (14).png"
+    },
+    {
+      "id": "monk-hand-of-the-tiger",
+      "className": "Monk",
+      "name": "Hand of the Tiger",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Skills that spend 4 Cadence become Critical Hits with Critical Damage\nincreased by 100%.",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (15).png"
+    },
+    {
+      "id": "monk-hand-of-thunder",
+      "className": "Monk",
+      "name": "Hand of Thunder",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "After Force Palm, your next Skill hit unleashes Force Palm again, dealing 60%\ndamage to enemies hit.",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (16).png"
+    },
+    {
+      "id": "monk-hand-of-fury",
+      "className": "Monk",
+      "name": "Hand of Fury",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Each Force Palm in a row has Damage increased by 40%, up to 120%\nafter 3 in a row.\nBeing hit resets the bonus.",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (17).png"
+    },
+    {
+      "id": "monk-hand-of-the-elements",
+      "className": "Monk",
+      "name": "Hand of the Elements",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Combo unleashes Force Palm on Skill hits instead of Attack hits.\nEach Force Palm grants the next element's Infusion and‘ Elemental Damage\nincreased by 6%, up to 24%.",
+      "keywords": [],
+      "sourceImage": "Traits/Monk/Screenshot (18).png"
+    },
+    {
+      "id": "paladin-rite-of-embers",
+      "className": "Paladin",
+      "name": "Rite of Embers",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Every 25 Focus spent on Spells grants 1 Zealot's Flame.",
+      "keywords": [
+        "Zealot's Flame"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (19).png"
+    },
+    {
+      "id": "paladin-tempering-blows",
+      "className": "Paladin",
+      "name": "Tempering Blows",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Being hit grants 1 Conviction, 2 while winding up a Charged Attack.",
+      "keywords": [
+        "Conviction"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (20).png"
+    },
+    {
+      "id": "paladin-forging-blows",
+      "className": "Paladin",
+      "name": "Forging Blows",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 350,
+      "description": "Charged Attack hits grant 1 Conviction, 2 for a Perfect Charged Attack.",
+      "keywords": [
+        "Conviction"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (21).png"
+    },
+    {
+      "id": "paladin-ward-of-embers",
+      "className": "Paladin",
+      "name": "Ward of Embers",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 400,
+      "description": "Burning an enemy grants Bastion.",
+      "keywords": [
+        "Bastion"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (22).png"
+    },
+    {
+      "id": "paladin-counterweight",
+      "className": "Paladin",
+      "name": "Counterweight",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "Being hit during a Charged Attack gives it Damage increased by 25% and\nPoise Damage increased by 50%.",
+      "keywords": [],
+      "sourceImage": "Traits/Paladin/Screenshot (23).png"
+    },
+    {
+      "id": "paladin-stoke-the-flames",
+      "className": "Paladin",
+      "name": "Stoke the Flames",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Every 3 hits grant 1 Radiant Fire. Charged Attack hits count as 3.",
+      "keywords": [
+        "Radiant Fire"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (24).png"
+    },
+    {
+      "id": "paladin-mercy-of-embers",
+      "className": "Paladin",
+      "name": "Mercy of Embers",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Burning an enemy grants 1 Mend.",
+      "keywords": [
+        "Mend"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (25).png"
+    },
+    {
+      "id": "paladin-oath-of-embers",
+      "className": "Paladin",
+      "name": "Oath of Embers",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Gain Fire Infusion.",
+      "keywords": [],
+      "sourceImage": "Traits/Paladin/Screenshot (26).png"
+    },
+    {
+      "id": "paladin-zealous-cadence",
+      "className": "Paladin",
+      "name": "Zealous Cadence",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Perfect Charged Attacks and Perfect Dodges grant Tempo.",
+      "keywords": [
+        "Tempo"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (27).png"
+    },
+    {
+      "id": "paladin-incandescence",
+      "className": "Paladin",
+      "name": "Incandescence",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "Perfect Charged Attack hits grant 2 Radiant Fire.\nRadiant Fire has Damage increased by 12.5% against enemies you Blocked\nor were hit by in the last 3 seconds.",
+      "keywords": [
+        "Radiant Fire"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (28).png"
+    },
+    {
+      "id": "paladin-afterglow",
+      "className": "Paladin",
+      "name": "Afterglow",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 900,
+      "description": "Every 20% of Max Health healed grants 1 Radiant Fire.",
+      "keywords": [
+        "Radiant Fire"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (29).png"
+    },
+    {
+      "id": "paladin-zealous-grace",
+      "className": "Paladin",
+      "name": "Zealous Grace",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "Perfect Dodges and Blocking an attack grant 2 Conviction.\nDodging removes only 2 Conviction.",
+      "keywords": [
+        "Conviction"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (30).png"
+    },
+    {
+      "id": "paladin-everglow",
+      "className": "Paladin",
+      "name": "Everglow",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "Radiant Fire activates only at 3 stacks.\nIt reaches 6 units, deals 100% damage and grants Mend to you and allies\ninside.",
+      "keywords": [
+        "Mend"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (31).png"
+    },
+    {
+      "id": "paladin-final-ember",
+      "className": "Paladin",
+      "name": "Final Ember",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Radiant Fire no longer activates on its own. Its stacks last 10 seconds,\nrefreshed by gaining a stack. Rune Attacks unleash all stacks at once, dealing\nmore damage per stack.",
+      "keywords": [],
+      "sourceImage": "Traits/Paladin/Screenshot (32).png"
+    },
+    {
+      "id": "paladin-ascend-to-grace",
+      "className": "Paladin",
+      "name": "Ascend to Grace",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Conviction, Perfect Charged Attack window is increased by\n50% instead of 25%, and Perfect Charged Attacks grant Clarity.",
+      "keywords": [
+        "Clarity"
+      ],
+      "sourceImage": "Traits/Paladin/Screenshot (33).png"
+    },
+    {
+      "id": "paladin-hammerfall",
+      "className": "Paladin",
+      "name": "Hammerfall",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Conviction, Perfect Charged Attack hits spend all Conviction\nto create a shockwave that deals 150% Physical damage to enemies around\nthe impact.",
+      "keywords": [],
+      "sourceImage": "Traits/Paladin/Screenshot (34).png"
+    },
+    {
+      "id": "plaguebearer-incubation",
+      "className": "Plaguebearer",
+      "name": "Incubation",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Every 20% of Infection buildup you apply grants 1 Malady.",
+      "keywords": [
+        "Malady"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (291).png"
+    },
+    {
+      "id": "plaguebearer-plague-mask",
+      "className": "Plaguebearer",
+      "name": "Plague Mask",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Hits against Infected enemies grant Max Health increased by 2%, 3% with a\ntwo-handed weapon, until combat ends. Max 5 stacks.",
+      "keywords": [],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (292).png"
+    },
+    {
+      "id": "plaguebearer-open-vein",
+      "className": "Plaguebearer",
+      "name": "Open Vein",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Skills have Damage increased by 20% and grant 1 Malady, but cost 2% of\nyour Max Health.",
+      "keywords": [
+        "Malady"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (293).png"
+    },
+    {
+      "id": "plaguebearer-epidemic",
+      "className": "Plaguebearer",
+      "name": "Epidemic",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Infecting an enemy grants I Plague Rat.",
+      "keywords": [
+        "Plague Rats"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (294).png"
+    },
+    {
+      "id": "plaguebearer-quarantine",
+      "className": "Plaguebearer",
+      "name": "Quarantine",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 500,
+      "description": "While no enemy is Nearby, Spell hits grant 3 Malady.",
+      "keywords": [
+        "Malady",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (295).png"
+    },
+    {
+      "id": "plaguebearer-plague-kiss",
+      "className": "Plaguebearer",
+      "name": "Plague Kiss",
+      "tier": 2,
+      "type": "Utility",
+      "cost": null,
+      "description": "Infected enemies you hit are Weak for as long as their Infection lasts.",
+      "keywords": [
+        "Weak"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (296).png"
+    },
+    {
+      "id": "plaguebearer-rabies",
+      "className": "Plaguebearer",
+      "name": "Rabies",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "Spell hits that cost 50 or more Focus consume the target's Infection to grant\nRabid.",
+      "keywords": [
+        "Rabid"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (297).png"
+    },
+    {
+      "id": "plaguebearer-carrier",
+      "className": "Plaguebearer",
+      "name": "Carrier",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 900,
+      "description": "Every 10% of Max Health lost grants 1 Plague Rat.",
+      "keywords": [
+        "Plague Rats"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (298).png"
+    },
+    {
+      "id": "plaguebearer-devour",
+      "className": "Plaguebearer",
+      "name": "Devour",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 700,
+      "description": "While an Infected enemy is fighting you, gain 1 Mend every 6 seconds.",
+      "keywords": [
+        "Mend"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (299).png"
+    },
+    {
+      "id": "plaguebearer-feeding-time",
+      "className": "Plaguebearer",
+      "name": "Feeding Time",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1100,
+      "description": "Spells grant 2 Plague Rats, but cost 15% of your Max Health.",
+      "keywords": [
+        "Plague Rats"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (300).png"
+    },
+    {
+      "id": "plaguebearer-bad-blood",
+      "className": "Plaguebearer",
+      "name": "Bad Blood",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1150,
+      "description": "Spells grant 5 Malady, but cost 10% of your Max Health.",
+      "keywords": [
+        "Malady"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (301).png"
+    },
+    {
+      "id": "plaguebearer-bloodletting",
+      "className": "Plaguebearer",
+      "name": "Bloodletting",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1150,
+      "description": "Focus Cost is reduced by 15%.\nSpells cost 8% of your Max Health.",
+      "keywords": [],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (302).png"
+    },
+    {
+      "id": "plaguebearer-outbreak",
+      "className": "Plaguebearer",
+      "name": "Outbreak",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "While at Max Malady, Spells create an outbreak for 6 seconds.\nEvery second while an enemy is Nearby, the outbreak spends 2 Malady to\ndeal 80% base Plague damage, but costs 2% of your Max Health.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (303).png"
+    },
+    {
+      "id": "plaguebearer-rat-king",
+      "className": "Plaguebearer",
+      "name": "Rat King",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Every 2 Plague Rats you release create 1 extra Plague Rat.",
+      "keywords": [],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (304).png"
+    },
+    {
+      "id": "plaguebearer-it-festers",
+      "className": "Plaguebearer",
+      "name": "It Festers",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Malady, Lifesteal is increased by 10% and Damage is\nincreased by 20%, but Damage Resistance is reduced by 25%.",
+      "keywords": [],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (305).png"
+    },
+    {
+      "id": "plaguebearer-patient-zero",
+      "className": "Plaguebearer",
+      "name": "Patient Zero",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Malady, your next Spell hit spends all Malady to apply\nNecrosis for 6 seconds. Necrosis deals 6% of the target's Health as\nPlague damage every second.",
+      "keywords": [],
+      "sourceImage": "Traits/Plaguebearer/Screenshot (306).png"
+    },
+    {
+      "id": "pyromancer-kindling",
+      "className": "Pyromancer",
+      "name": "Kindling",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Each Burning enemy grants you 1 Brand every second.",
+      "keywords": [
+        "Brand"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (307).png"
+    },
+    {
+      "id": "pyromancer-ember-ward",
+      "className": "Pyromancer",
+      "name": "Ember Ward",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Burning an enemy grants a Barrier of 10% of your Max Health.",
+      "keywords": [],
+      "sourceImage": "Traits/Pyromancer/Screenshot (308).png"
+    },
+    {
+      "id": "pyromancer-wildfire",
+      "className": "Pyromancer",
+      "name": "Wildfire",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "Damage Over Time is increased by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Pyromancer/Screenshot (309).png"
+    },
+    {
+      "id": "pyromancer-combustion",
+      "className": "Pyromancer",
+      "name": "Combustion",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "Burning an enemy unleashes a Heat Burst on it.",
+      "keywords": [
+        "Heat"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (310).png"
+    },
+    {
+      "id": "pyromancer-heat-haze",
+      "className": "Pyromancer",
+      "name": "Heat Haze",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 600,
+      "description": "While no enemy is Nearby, Spell hits grant 2 Heat.",
+      "keywords": [
+        "Heat",
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (311).png"
+    },
+    {
+      "id": "pyromancer-stoke",
+      "className": "Pyromancer",
+      "name": "Stoke",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 700,
+      "description": "Burning an enemy applies Vulnerability to it until its Burn ends.",
+      "keywords": [
+        "Vulnerability"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (312).png"
+    },
+    {
+      "id": "pyromancer-bellows",
+      "className": "Pyromancer",
+      "name": "Bellows",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Skills grant 1 Heat.",
+      "keywords": [
+        "Heat"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (313).png"
+    },
+    {
+      "id": "pyromancer-phoenix-flame",
+      "className": "Pyromancer",
+      "name": "Phoenix Flame",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 800,
+      "description": "Burning enemies restore 10 Focus to you every 5 seconds.",
+      "keywords": [],
+      "sourceImage": "Traits/Pyromancer/Screenshot (314).png"
+    },
+    {
+      "id": "pyromancer-to-ashes-with-them",
+      "className": "Pyromancer",
+      "name": "To Ashes with Them",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 900,
+      "description": "If your Burn would kill an enemy within 5 seconds, that enemy is executed\ninstead, restoring 25 Focus and unleashing a Heat Burst.",
+      "keywords": [
+        "Heat"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (315).png"
+    },
+    {
+      "id": "pyromancer-everburn",
+      "className": "Pyromancer",
+      "name": "Everburn",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Every 20% of Burn buildup you apply grants 1 Brand.",
+      "keywords": [
+        "Brand"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (316).png"
+    },
+    {
+      "id": "pyromancer-watchfire",
+      "className": "Pyromancer",
+      "name": "Watchfire",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "Burning yourself grants Max Brand.\nSkills add 20% to your Burn buildup.",
+      "keywords": [
+        "Brand"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (317).png"
+    },
+    {
+      "id": "pyromancer-hellfire-rite",
+      "className": "Pyromancer",
+      "name": "Hellfire Rite",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Spell hits grant 1 Heat, 3 against Burning enemies.",
+      "keywords": [
+        "Heat"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (318).png"
+    },
+    {
+      "id": "pyromancer-eternal-furnace",
+      "className": "Pyromancer",
+      "name": "Eternal Furnace",
+      "tier": 4,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "While in combat, every second gain 1 Heat, but add 10% to your Burn\nbuildup. Spells remove all your buildup.",
+      "keywords": [
+        "Heat"
+      ],
+      "sourceImage": "Traits/Pyromancer/Screenshot (319).png"
+    },
+    {
+      "id": "pyromancer-pride-of-the-sun",
+      "className": "Pyromancer",
+      "name": "Pride of the Sun",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Max Heat is increased by 5.\nWhile above 5 stacks, Spells unleash a Heat Burst and spend only 1 stack.",
+      "keywords": [],
+      "sourceImage": "Traits/Pyromancer/Screenshot (320).png"
+    },
+    {
+      "id": "pyromancer-cinder-trail",
+      "className": "Pyromancer",
+      "name": "Cinder Trail",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "At 5 Brand, Burning enemies leave a fire trail. Enemies inside take 25% base\nFire damage every second.",
+      "keywords": [],
+      "sourceImage": "Traits/Pyromancer/Screenshot (321).png"
+    },
+    {
+      "id": "pyromancer-azurefire",
+      "className": "Pyromancer",
+      "name": "Azurefire",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Brand, your Burn turns blue and has Damage increased by\n100%. While Burning, Fire damage is increased by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Pyromancer/Screenshot (322).png"
+    },
+    {
+      "id": "rogue-relentless",
+      "className": "Rogue",
+      "name": "Relentless",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Hits grant 2 Razor, 4 from behind.",
+      "keywords": [
+        "Razor"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (243).png"
+    },
+    {
+      "id": "rogue-blindside",
+      "className": "Rogue",
+      "name": "Blindside",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 250,
+      "description": "Rear Attacks and Sneak Attacks have Critical Chance increased by 40%.",
+      "keywords": [
+        "Sneak"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (244).png"
+    },
+    {
+      "id": "rogue-endless-dance",
+      "className": "Rogue",
+      "name": "Endless Dance",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 350,
+      "description": "Landing 4 Attack hits within 10 seconds grants Fervor.",
+      "keywords": [
+        "Fervor"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (245).png"
+    },
+    {
+      "id": "rogue-deep-cuts",
+      "className": "Rogue",
+      "name": "Deep Cuts",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 400,
+      "description": "Critical Damage is increased by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Rogue/Screenshot (246).png"
+    },
+    {
+      "id": "rogue-treacherous-blade",
+      "className": "Rogue",
+      "name": "Treacherous Blade",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 500,
+      "description": "For 3 seconds after a Perfect Dodge, hits grant 5 Razor.",
+      "keywords": [
+        "Razor"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (247).png"
+    },
+    {
+      "id": "rogue-fancy-footwork",
+      "className": "Rogue",
+      "name": "Fancy Footwork",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 600,
+      "description": "Perfect Dodges grant Fervor and restore 15% of your Max Stamina.",
+      "keywords": [
+        "Fervor"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (248).png"
+    },
+    {
+      "id": "rogue-sharpened-evasion",
+      "className": "Rogue",
+      "name": "Sharpened Evasion",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Dodge window is increased by 25%. Perfect Dodges grant 3 Razor.",
+      "keywords": [
+        "Razor"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (249).png"
+    },
+    {
+      "id": "rogue-blood-rush",
+      "className": "Rogue",
+      "name": "Blood Rush",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Being noticed grants Fervor. Attack hits extend it by 1 second.\nFervor also grants Bleed Infusion.",
+      "keywords": [
+        "Fervor"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (250).png"
+    },
+    {
+      "id": "rogue-death-by-a-thousand-cuts",
+      "className": "Rogue",
+      "name": "Death by a Thousand Cuts",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Attack hits against Bleeding enemies consume 15% of the target's Bleed to deal\n30% Bleed damage.",
+      "keywords": [],
+      "sourceImage": "Traits/Rogue/Screenshot (251).png"
+    },
+    {
+      "id": "rogue-ragged-cuts",
+      "className": "Rogue",
+      "name": "Ragged Cuts",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "For 5 seconds after a Rune Attack, Attacks gain the Bloodlust bonus.",
+      "keywords": [
+        "Bloodlust"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (252).png"
+    },
+    {
+      "id": "rogue-lightfooted",
+      "className": "Rogue",
+      "name": "Lightfooted",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 900,
+      "description": "While at 50% or less \" equipment load, your Dodge becomes a Quickstep.",
+      "keywords": [],
+      "sourceImage": "Traits/Rogue/Screenshot (253).png"
+    },
+    {
+      "id": "rogue-adrenaline-spike",
+      "className": "Rogue",
+      "name": "Adrenaline Spike",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Every 4 Critical Hits grant Clarity.",
+      "keywords": [
+        "Clarity"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (254).png"
+    },
+    {
+      "id": "rogue-over-the-edge",
+      "className": "Rogue",
+      "name": "Over the Edge",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Reaching Max Razor grants Maniac.\nRazor doesn't decay while Maniac lasts, but is completely lost once it ends.",
+      "keywords": [
+        "Maniac"
+      ],
+      "sourceImage": "Traits/Rogue/Screenshot (255).png"
+    },
+    {
+      "id": "rogue-cruel-verdict",
+      "className": "Rogue",
+      "name": "Cruel Verdict",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Razor, your next Spell becomes a Critical Hit and spends all\nRazor.",
+      "keywords": [],
+      "sourceImage": "Traits/Rogue/Screenshot (256).png"
+    },
+    {
+      "id": "rogue-bleed-out",
+      "className": "Rogue",
+      "name": "Bleed Out",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Critical Hits against Bleeding enemies have Critical Damage increased by\n50%.",
+      "keywords": [],
+      "sourceImage": "Traits/Rogue/Screenshot (257).png"
+    },
+    {
+      "id": "rogue-killing-rhythm",
+      "className": "Rogue",
+      "name": "Killing Rhythm",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Critical Hits spend 5 Razor to have Critical Damage increased by 40%.",
+      "keywords": [],
+      "sourceImage": "Traits/Rogue/Screenshot (258).png"
+    },
+    {
+      "id": "sentinel-warden-s-reach",
+      "className": "Sentinel",
+      "name": "Warden's Reach",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Every 2 Attack hits grant 1 Spirit Blade.",
+      "keywords": [
+        "Spirit Blade"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232532.png"
+    },
+    {
+      "id": "sentinel-unbroken-watch",
+      "className": "Sentinel",
+      "name": "Unbroken Watch",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Armor is increased by 15%.",
+      "keywords": [],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232544.png"
+    },
+    {
+      "id": "sentinel-tireless-watch",
+      "className": "Sentinel",
+      "name": "Tireless Watch",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "While in combat, heal 1% of your Max Health every second.",
+      "keywords": [],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232644.png"
+    },
+    {
+      "id": "sentinel-holdfast",
+      "className": "Sentinel",
+      "name": "Holdfast",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 400,
+      "description": "Staggering an enemy creates a Fortress for 3 seconds.",
+      "keywords": [
+        "Fortress"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232647.png"
+    },
+    {
+      "id": "sentinel-trade-blows",
+      "className": "Sentinel",
+      "name": "Trade Blows",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": null,
+      "description": "Being hit grants 2 Vigil. Parries grant 6 Vigil.",
+      "keywords": [
+        "Vigil"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232650.png"
+    },
+    {
+      "id": "sentinel-iron-burden",
+      "className": "Sentinel",
+      "name": "Iron Burden",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Max Health is increased by 3% for every 30 Weight , up to 15%.",
+      "keywords": [],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232653.png"
+    },
+    {
+      "id": "sentinel-standfast",
+      "className": "Sentinel",
+      "name": "Standfast",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Parries create a Fortress for 5 seconds.",
+      "keywords": [
+        "Fortress"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232656.png"
+    },
+    {
+      "id": "sentinel-long-vigil",
+      "className": "Sentinel",
+      "name": "Long Vigil",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 900,
+      "description": "Spells grant 2 Vigil.",
+      "keywords": [
+        "Vigil"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232658.png"
+    },
+    {
+      "id": "sentinel-oathspear",
+      "className": "Sentinel",
+      "name": "Oathspear",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 900,
+      "description": "Spells with a Focus Cost of 100 create a Fortress for 6 seconds.",
+      "keywords": [
+        "Fortress"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232701.png"
+    },
+    {
+      "id": "sentinel-spirit-reserve",
+      "className": "Sentinel",
+      "name": "Spirit Reserve",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "While your Focus is above 125, you always have at least 3 Spirit Blades.",
+      "keywords": [
+        "Spirit Blade"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232704.png"
+    },
+    {
+      "id": "sentinel-wall-of-iron",
+      "className": "Sentinel",
+      "name": "Wall of Iron",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1000,
+      "description": "While at 140 or more Weight, being hit grants Max Vigil.",
+      "keywords": [
+        "Vigil"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232707.png"
+    },
+    {
+      "id": "sentinel-unfelled",
+      "className": "Sentinel",
+      "name": "Unfelled",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Being hit for more than 20% of your Max Health spreads the damage over 4\nseconds and grants 1 Mend.",
+      "keywords": [
+        "Mend"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232709.png"
+    },
+    {
+      "id": "sentinel-hold-the-line",
+      "className": "Sentinel",
+      "name": "Hold the Line",
+      "tier": 4,
+      "type": "Offensive",
+      "cost": 1200,
+      "description": "Staggering an enemy grants Max Vigil.",
+      "keywords": [
+        "Vigil"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232713.png"
+    },
+    {
+      "id": "sentinel-the-last-bastion",
+      "className": "Sentinel",
+      "name": "The Last Bastion",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "A Fortress also grants Bastion to everyone inside and deals 30% base\ndamage to enemies inside every second.",
+      "keywords": [
+        "Bastion"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232715.png"
+    },
+    {
+      "id": "sentinel-living-steel",
+      "className": "Sentinel",
+      "name": "Living Steel",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Vigil, Parries spend all Vigil to heal you and Nearby allies for\n20% of Max Health.",
+      "keywords": [
+        "Nearby"
+      ],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232718.png"
+    },
+    {
+      "id": "sentinel-twin-spirit",
+      "className": "Sentinel",
+      "name": "Twin Spirit",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "For 8 seconds after a Spell with a Focus Cost of 100 at 3 Spirit Blades,\nBasic Attacks strike a second time for 30% of their damage.\nThen all Spirit Blades are lost.",
+      "keywords": [],
+      "sourceImage": "Traits/Sentinel/Screenshot 2026-12-20 232720.png"
+    },
+    {
+      "id": "storm-bringer-conductor",
+      "className": "Storm bringer",
+      "name": "Conductor",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Every 100% of Shock buildup you apply grants 1 Tempest Sphere.",
+      "keywords": [
+        "Tempest Sphere"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (323).png"
+    },
+    {
+      "id": "storm-bringer-insulated",
+      "className": "Storm bringer",
+      "name": "Insulated",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Shocking an enemy grants a Barrier of 5% of your Max Health, up to 10%.",
+      "keywords": [],
+      "sourceImage": "Traits/Storm bringer/Screenshot (324).png"
+    },
+    {
+      "id": "storm-bringer-live-wire",
+      "className": "Storm bringer",
+      "name": "Live Wire",
+      "tier": 1,
+      "type": "Utility",
+      "cost": null,
+      "description": "Skill hits restore 5 Focus .",
+      "keywords": [],
+      "sourceImage": "Traits/Storm bringer/Screenshot (325).png"
+    },
+    {
+      "id": "storm-bringer-arc-step",
+      "className": "Storm bringer",
+      "name": "Arc Step",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 400,
+      "description": "Skill hits grant 3 Surge.",
+      "keywords": [
+        "Surge"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (326).png"
+    },
+    {
+      "id": "storm-bringer-thunderclap",
+      "className": "Storm bringer",
+      "name": "Thunderclap",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Shocking an enemy grants 8 Surge.",
+      "keywords": [
+        "Surge"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (327).png"
+    },
+    {
+      "id": "storm-bringer-grounding-rod",
+      "className": "Storm bringer",
+      "name": "Grounding Rod",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 700,
+      "description": "Shocking an enemy applies Weak to it.",
+      "keywords": [
+        "Weak"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (328).png"
+    },
+    {
+      "id": "storm-bringer-capacitor",
+      "className": "Storm bringer",
+      "name": "Capacitor",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 700,
+      "description": "Every 50 Focus spent on Spells grants 1 Tempest Sphere.",
+      "keywords": [
+        "Tempest Sphere"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (329).png"
+    },
+    {
+      "id": "storm-bringer-razor-gale",
+      "className": "Storm bringer",
+      "name": "Razor Gale",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 900,
+      "description": "Inflicting an Affliction on an enemy grants 6 Razor.",
+      "keywords": [
+        "Razor"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (330).png"
+    },
+    {
+      "id": "storm-bringer-flashpoint",
+      "className": "Storm bringer",
+      "name": "Flashpoint",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Critical Hits grant 7 Surge.",
+      "keywords": [
+        "Surge"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (331).png"
+    },
+    {
+      "id": "storm-bringer-stormcrown",
+      "className": "Storm bringer",
+      "name": "Stormcrown",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1100,
+      "description": "While your Focus is above 100, Spell hits, Critical Hits and every 100% of\nShock buildup you apply grant 1 Tempest Sphere.",
+      "keywords": [
+        "Tempest Sphere"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (332).png"
+    },
+    {
+      "id": "storm-bringer-weathered-storm",
+      "className": "Storm bringer",
+      "name": "Weathered Storm",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 150,
+      "description": "Hits grant 2 Surge, 4 with a two-handed weapon.\nBeing hit or Blocking an attack removes only 2 stacks, but Surge bonuses are\nhalved.",
+      "keywords": [
+        "Surge"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (333).png"
+    },
+    {
+      "id": "storm-bringer-calm-before-the-storm",
+      "className": "Storm bringer",
+      "name": "Calm Before the Storm",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "Spell hits against distant enemies grant 10 Surge.\nBeing hit or Blocking an attack removes all Surge.",
+      "keywords": [
+        "Surge"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (334).png"
+    },
+    {
+      "id": "storm-bringer-tempest-conduit",
+      "className": "Storm bringer",
+      "name": "Tempest Conduit",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "Spells no longer spend Tempest Spheres when launching them.",
+      "keywords": [],
+      "sourceImage": "Traits/Storm bringer/Screenshot (335).png"
+    },
+    {
+      "id": "storm-bringer-eye-of-the-storm",
+      "className": "Storm bringer",
+      "name": "Eye of the Storm",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Spells no longer launch Tempest Spheres.\nAt 3 Spheres, they orbit you for 8 seconds, each dealing 20% damage.",
+      "keywords": [],
+      "sourceImage": "Traits/Storm bringer/Screenshot (336).png"
+    },
+    {
+      "id": "storm-bringer-stormcaller",
+      "className": "Storm bringer",
+      "name": "Stormcaller",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Max Tempest Spheres is increased by 2, but they launch only at 3 or more.\nLaunching them creates Struck Earth for 3 seconds.",
+      "keywords": [
+        "Struck Earth"
+      ],
+      "sourceImage": "Traits/Storm bringer/Screenshot (337).png"
+    },
+    {
+      "id": "storm-bringer-overclock",
+      "className": "Storm bringer",
+      "name": "Overclock",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "While at Max Surge, Shock buildup is increased by 100%.",
+      "keywords": [],
+      "sourceImage": "Traits/Storm bringer/Screenshot (338).png"
+    },
+    {
+      "id": "warlord-hack",
+      "className": "Warlord",
+      "name": "Hack",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Attack hits grant 1 Bloodlust, 2 with a two-handed weapon.",
+      "keywords": [
+        "Bloodlust"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (195).png"
+    },
+    {
+      "id": "warlord-coagulate",
+      "className": "Warlord",
+      "name": "Coagulate",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": null,
+      "description": "Every 10% of your Max Health lost grants 2 Serration.",
+      "keywords": [
+        "Serration"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (196).png"
+    },
+    {
+      "id": "warlord-blood-drinker",
+      "className": "Warlord",
+      "name": "Blood Drinker",
+      "tier": 1,
+      "type": "Utility",
+      "cost": null,
+      "description": "Lifesteal is increased by 10% against Bleeding enemies.",
+      "keywords": [],
+      "sourceImage": "Traits/Warlord/Screenshot (197).png"
+    },
+    {
+      "id": "warlord-first-cut",
+      "className": "Warlord",
+      "name": "First Cut",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": null,
+      "description": "Every 50% of Bleed buildup you apply grants 1 Serration.",
+      "keywords": [
+        "Serration"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (198).png"
+    },
+    {
+      "id": "warlord-bloodiron",
+      "className": "Warlord",
+      "name": "Bloodiron",
+      "tier": 2,
+      "type": "Utility",
+      "cost": null,
+      "description": "Gain Bleed Infusion.",
+      "keywords": [],
+      "sourceImage": "Traits/Warlord/Screenshot (199).png"
+    },
+    {
+      "id": "warlord-blood-rain",
+      "className": "Warlord",
+      "name": "Blood Rain",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 600,
+      "description": "Rune Attack hits rip out 2 Blood Blobs.",
+      "keywords": [
+        "Blood Blob"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (200).png"
+    },
+    {
+      "id": "warlord-reckless-butcher",
+      "className": "Warlord",
+      "name": "Reckless Butcher",
+      "tier": 2,
+      "type": "Utility",
+      "cost": null,
+      "description": "Damage is increased by 10% against Bleeding enemies.",
+      "keywords": [],
+      "sourceImage": "Traits/Warlord/Screenshot (201).png"
+    },
+    {
+      "id": "warlord-gutting-step",
+      "className": "Warlord",
+      "name": "Gutting Step",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Perfect Dodges grant 2 Serration.",
+      "keywords": [
+        "Serration"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (202).png"
+    },
+    {
+      "id": "warlord-tear-them-apart",
+      "className": "Warlord",
+      "name": "Tear Them Apart",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 900,
+      "description": "Charged Attacks always gain the Bloodlust bonus, but cost 20% of your\nMax Health.",
+      "keywords": [
+        "Bloodlust"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (203).png"
+    },
+    {
+      "id": "warlord-blood-offering",
+      "className": "Warlord",
+      "name": "Blood Offering",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 1000,
+      "description": "Rune Attacks grant 2 Serration, but cost 5% of your Max Health.\nRune Attack hits spend Serration only at max stacks.",
+      "keywords": [
+        "Serration"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (204).png"
+    },
+    {
+      "id": "warlord-master-of-battle",
+      "className": "Warlord",
+      "name": "Master of Battle",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Attack hits, Rune Attack hits, Parries and Perfect Dodges grant 1 Bloodlust, 2\nwith a two-handed weapon.\nBeing hit removes all Bloodlust.",
+      "keywords": [
+        "Bloodlust"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (205).png"
+    },
+    {
+      "id": "warlord-blood-debt",
+      "className": "Warlord",
+      "name": "Blood Debt",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": 1200,
+      "description": "Perfect Dodges grant 3 Serration and Parries grant 4.\nBeing hit adds 50% to your Bleed buildup.",
+      "keywords": [
+        "Serration"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (206).png"
+    },
+    {
+      "id": "warlord-choice-cuts",
+      "className": "Warlord",
+      "name": "Choice Cuts",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "Rune Attack hits rip out 1 Blood Blob for every 4 Serration spent instead of 2,\nbut Blood Blobs come in three random sizes.\nSmall heals 4% of your Max Health, Medium heals 6% and grants Fervor,\nLarge heals 8% and grants Clarity.",
+      "keywords": [
+        "Fervor",
+        "Clarity"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (207).png"
+    },
+    {
+      "id": "warlord-gut-rip",
+      "className": "Warlord",
+      "name": "Gut Rip",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Unleashing Bloodlust also rips out 2 Blood Blobs.",
+      "keywords": [
+        "Blood Blob"
+      ],
+      "sourceImage": "Traits/Warlord/Screenshot (208).png"
+    },
+    {
+      "id": "warlord-butcher-s-verdict",
+      "className": "Warlord",
+      "name": "Butcher's Verdict",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "For 5 seconds after unleashing Bloodlust, your next Rune Attack also gains the\nBloodlust bonus.",
+      "keywords": [],
+      "sourceImage": "Traits/Warlord/Screenshot (209).png"
+    },
+    {
+      "id": "warlord-red-rupture",
+      "className": "Warlord",
+      "name": "Red Rupture",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Blood Blobs explode 1 second after landing, dealing 50% base Bleed damage\nto enemies within 3 units and healing 4% of your Max Health.\nBlood Blobs can no longer be picked up.",
+      "keywords": [],
+      "sourceImage": "Traits/Warlord/Screenshot (210).png"
+    },
+    {
+      "id": "wraith-spectral-rhythm",
+      "className": "Wraith",
+      "name": "Spectral Rhythm",
+      "tier": 1,
+      "type": "Offensive",
+      "cost": 150,
+      "description": "Attack hits grant 1 Mirage, 2 with the 3rd Attack of an Attack chain.",
+      "keywords": [
+        "Mirage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (259).png"
+    },
+    {
+      "id": "wraith-dread-step",
+      "className": "Wraith",
+      "name": "Dread Step",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 250,
+      "description": "Perfect Dodges apply Weak to the attacker.",
+      "keywords": [
+        "Weak"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (260).png"
+    },
+    {
+      "id": "wraith-light-touch",
+      "className": "Wraith",
+      "name": "Light Touch",
+      "tier": 1,
+      "type": "Utility",
+      "cost": 350,
+      "description": "While your Weight is below 65, 8 Critical Chance is increased by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Wraith/Screenshot (261).png"
+    },
+    {
+      "id": "wraith-unburdened",
+      "className": "Wraith",
+      "name": "Unburdened",
+      "tier": 1,
+      "type": "Defensive",
+      "cost": 400,
+      "description": "While your Health is above 90%, Damage is increased by 10%.",
+      "keywords": [],
+      "sourceImage": "Traits/Wraith/Screenshot (262).png"
+    },
+    {
+      "id": "wraith-spirit-tithe",
+      "className": "Wraith",
+      "name": "Spirit Tithe",
+      "tier": 2,
+      "type": "Utility",
+      "cost": 500,
+      "description": "Every 25 Focus spent grants 2 Mirage.",
+      "keywords": [
+        "Mirage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (263).png"
+    },
+    {
+      "id": "wraith-shade-riposte",
+      "className": "Wraith",
+      "name": "Shade Riposte",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 600,
+      "description": "Parries grant 3 Afterimage.",
+      "keywords": [
+        "Afterimage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (264).png"
+    },
+    {
+      "id": "wraith-ghost-tempo",
+      "className": "Wraith",
+      "name": "Ghost Tempo",
+      "tier": 2,
+      "type": "Offensive",
+      "cost": 700,
+      "description": "Every 4 Attack hits grant 1 Afterimage.",
+      "keywords": [
+        "Afterimage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (265).png"
+    },
+    {
+      "id": "wraith-vanishing-riposte",
+      "className": "Wraith",
+      "name": "Vanishing Riposte",
+      "tier": 2,
+      "type": "Defensive",
+      "cost": 800,
+      "description": "Parries deflect projectiles and grant 8 Mirage.",
+      "keywords": [
+        "Mirage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (266).png"
+    },
+    {
+      "id": "wraith-shade-rite",
+      "className": "Wraith",
+      "name": "Shade Rite",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 800,
+      "description": "Spells that cost IOO or more Focus grant Afterimage for 6 seconds.",
+      "keywords": [
+        "Afterimage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (267).png"
+    },
+    {
+      "id": "wraith-spirit-veil",
+      "className": "Wraith",
+      "name": "Spirit Veil",
+      "tier": 3,
+      "type": "Utility",
+      "cost": 900,
+      "description": "Every 50 Focus spent grants Afterimage for 3 seconds.\nAfter being hit, Focus Gain is reduced by 25% for 5 seconds.",
+      "keywords": [
+        "Afterimage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (268).png"
+    },
+    {
+      "id": "wraith-vanishing-act",
+      "className": "Wraith",
+      "name": "Vanishing Act",
+      "tier": 3,
+      "type": "Offensive",
+      "cost": 1000,
+      "description": "Casting a Skill or Spell grants 8 Mirage. You can't gain Mirage again for 8\nseconds.",
+      "keywords": [
+        "Mirage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (269).png"
+    },
+    {
+      "id": "wraith-ghost-dance",
+      "className": "Wraith",
+      "name": "Ghost Dance",
+      "tier": 3,
+      "type": "Defensive",
+      "cost": null,
+      "description": "Perfect Dodges grant 4 Mirage and Afterimage for 3 seconds.",
+      "keywords": [
+        "Mirage",
+        "Afterimage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (270).png"
+    },
+    {
+      "id": "wraith-smoke-image",
+      "className": "Wraith",
+      "name": "Smoke Image",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1200,
+      "description": "Mirage activates only at 8 stacks. Blinks can be followed by a free Blink within\n2 seconds.",
+      "keywords": [],
+      "sourceImage": "Traits/Wraith/Screenshot (271).png"
+    },
+    {
+      "id": "wraith-echoing-steps",
+      "className": "Wraith",
+      "name": "Echoing Steps",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Blinks grant Afterimage for 3 seconds.",
+      "keywords": [
+        "Afterimage"
+      ],
+      "sourceImage": "Traits/Wraith/Screenshot (272).png"
+    },
+    {
+      "id": "wraith-phantom-guard",
+      "className": "Wraith",
+      "name": "Phantom Guard",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "With 4 or more Mirage, being hit spends all stacks and Blinks you behind the\nattacker, and that hit has Damage reduced by 20%.",
+      "keywords": [],
+      "sourceImage": "Traits/Wraith/Screenshot (273).png"
+    },
+    {
+      "id": "wraith-ember-wake",
+      "className": "Wraith",
+      "name": "Ember Wake",
+      "tier": 4,
+      "type": "Ascension",
+      "cost": 1500,
+      "description": "Blinks create a fire burst at the starting point that deals 100% Fire damage to\nenemies within 3 units.",
+      "keywords": [],
+      "sourceImage": "Traits/Wraith/Screenshot (274).png"
+    }
+  ]
+}

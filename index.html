@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11110f">
+    <title>NRFTW · Trait Compendium</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="trait-examples.js" defer></script>
+    <script src="examples/archer.js" defer></script>
+    <script src="examples/assassin.js" defer></script>
+    <script src="examples/barbarian.js" defer></script>
+    <script src="examples/berserker.js" defer></script>
+    <script src="examples/brute.js" defer></script>
+    <script src="examples/cleric.js" defer></script>
+    <script src="examples/crusader.js" defer></script>
+    <script src="examples/cutthroat.js" defer></script>
+    <script src="examples/dragoon.js" defer></script>
+    <script src="examples/fencer.js" defer></script>
+    <script src="examples/frost-mage.js" defer></script>
+    <script src="examples/guardian.js" defer></script>
+    <script src="examples/harbinger.js" defer></script>
+    <script src="examples/knight.js" defer></script>
+    <script src="examples/marauder.js" defer></script>
+    <script src="examples/monk.js" defer></script>
+    <script src="examples/paladin.js" defer></script>
+    <script src="examples/plaguebearer.js" defer></script>
+    <script src="examples/pyromancer.js" defer></script>
+    <script src="examples/rogue.js" defer></script>
+    <script src="examples/sentinel.js" defer></script>
+    <script src="examples/storm-bringer.js" defer></script>
+    <script src="examples/warlord.js" defer></script>
+    <script src="examples/wraith.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Trait Compendium home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span><strong>NRFTW</strong><small>Trait compendium</small></span>
+      </a>
+      <div class="topbar-note"><span class="status-dot"></span> Local character builder</div>
+      <div class="trait-count" id="trait-count">Loading traits…</div>
+    </header>
+
+    <main class="workspace">
+      <aside class="class-rail" aria-label="Classes">
+        <div class="section-kicker">Compendium</div>
+        <div class="rail-heading">Classes <span id="class-count"></span></div>
+        <nav id="class-list" class="class-list"></nav>
+        <div class="rail-footnote">Choose a class to browse its traits. Search filters the full compendium.</div>
+      </aside>
+
+      <section class="catalog" aria-label="Trait catalog">
+        <div class="catalog-heading">
+          <div>
+            <div class="section-kicker">Field guide · <span id="active-class-label">All classes</span></div>
+            <h1 id="page-title">Trait compendium</h1>
+          </div>
+          <div class="results-count" id="results-count"></div>
+        </div>
+
+        <div class="filters" role="search">
+          <label class="search-field">
+            <span class="sr-only">Search trait names, descriptions, or keywords</span>
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="text-filter" type="search" placeholder="Search traits, effects, keywords…" autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <label class="select-field">
+            <span class="sr-only">Filter by keyword</span>
+            <select id="keyword-filter"><option value="">All keywords</option></select>
+          </label>
+          <label class="select-field type-select">
+            <span class="sr-only">Filter by trait type</span>
+            <select id="type-filter">
+              <option value="">All types</option>
+              <option value="Offensive">Offensive</option>
+              <option value="Defensive">Defensive</option>
+              <option value="Utility">Utility</option>
+              <option value="Ascension">Ascension</option>
+            </select>
+          </label>
+          <button id="clear-filters" class="clear-button" type="button" hidden>Clear</button>
+        </div>
+        <div id="filter-note" class="filter-note" aria-live="polite"></div>
+        <div id="trait-grid" class="trait-grid" aria-live="polite"></div>
+
+        <section class="character-panel panel" aria-labelledby="build-heading">
+          <div class="character-heading">
+            <h2 id="build-heading">Your build</h2>
+            <span class="loadout-summary" id="loadout-summary">0 / 6 equipped</span>
+            <span class="loadout-hint">Saved in this browser</span>
+            <button id="reset-build" class="text-button" type="button">Reset</button>
+          </div>
+          <div id="loadout" class="loadout"></div>
+        </section>
+      </section>
+
+      <aside class="right-rail" aria-label="Trait details">
+        <section class="detail-panel panel">
+          <div class="panel-topline"><span class="section-kicker">Trait details</span><span class="detail-index" id="detail-index">—</span></div>
+          <div id="trait-detail" class="trait-detail">
+            <div class="detail-empty">
+              <span class="empty-glyph" aria-hidden="true">✦</span>
+              <h2>Select a trait</h2>
+              <p>Choose any trait in the compendium to read its effect and add it to your character.</p>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
