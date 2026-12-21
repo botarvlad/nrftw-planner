@@ -1,6 +1,6 @@
 # NRFTW Trait Compendium
 
-A local-only trait browser and character loadout builder. The trait catalog is stored in `traits.json`; character assignments are saved in this browser's local storage.
+A static trait browser and character loadout builder, live at https://botarvlad.github.io/nrftw-planner/. The trait catalog is stored in `traits.json`; character assignments are saved in this browser's local storage.
 
 Hover over or focus a keyword in the trait details to see its definition. Clicking or tapping a keyword shows its definition and filters the catalog. Each keyword is defined once in `keywordDefinitions`; traits reference those definitions by name.
 
@@ -11,6 +11,10 @@ Click a filled slot in **Your build** to open that trait's details, just like cl
 The app fits the browser window without page scrolling: only the class list and trait list scroll. When a trait's details don't fit the details panel, use **‹ Prev / Next ›** to page through them.
 
 Run the calculator checks with `node --test trait-examples.test.cjs`.
+
+## Deploy
+
+GitHub Pages serves the `main` branch root as-is (`.nojekyll` turns off Jekyll processing). Pushing to `main` redeploys the site.
 
 ## Run locally
 
