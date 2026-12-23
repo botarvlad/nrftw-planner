@@ -1,0 +1,10 @@
+{
+  "name": "nrftw-planner",
+  "private": true,
+  "description": "No Rest for the Wicked trait compendium and character planner. Static site: no build step, no dependencies.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "test": "node --test"
+  }
+}
